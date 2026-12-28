@@ -1,0 +1,16 @@
+{
+  "square":     { "persian": "میدان نقش جهان", "translit": "Meydān-e Naghsh-e Jahān", "english": "Naqsh-e Jahan Square", "needs_review": true },
+  "bazaar":     { "persian": "بازار بزرگ", "translit": "Bāzār-e Bozorg", "english": "Grand Bazaar", "needs_review": true },
+  "restaurant": { "persian": "رستوران گلستان", "translit": "Restorān-e Golestān", "english": "Golestan Restaurant", "needs_review": true },
+  "cafe":       { "persian": "کافه یاس", "translit": "Kāfe Yās", "english": "Yas Café", "needs_review": true },
+  "gaz":        { "persian": "گز فیروزه", "translit": "Gaz-e Firuze", "english": "Firuzeh Gaz (nougat)", "needs_review": true },
+  "handicrafts": { "persian": "صنایع دستی زاینده", "translit": "Sanāye'-e dasti-ye Zāyande", "english": "Zayandeh Handicrafts", "needs_review": true },
+  "handicrafts_2": { "persian": "صنایع دستی", "translit": "Sanāye'-e dasti", "english": "Handicrafts", "needs_review": true },
+  "restaurant_2": { "persian": "رستوران نگین", "translit": "Restorān-e Negin", "english": "Negin Restaurant", "needs_review": true },
+  "rugs":       { "persian": "فرش نگین", "translit": "Farsh-e Negin", "english": "Negin Rugs", "needs_review": true },
+  "hotel":      { "persian": "هتل", "translit": "Hotel", "english": "Hotel", "needs_review": true },
+  "atashgah":   { "persian": "آتشگاه", "translit": "Ātashgāh", "english": "Fire temple", "needs_review": true },
+  "concert":    { "persian": "کنسرت", "translit": "Konsert", "english": "Concert", "needs_review": true },
+  "tickets":    { "persian": "بلیت", "translit": "Belit", "english": "Tickets", "needs_review": true },
+  "exit":       { "persian": "خروج", "translit": "Khoruj", "english": "Exit", "needs_review": true }
+}

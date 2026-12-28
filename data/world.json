@@ -1,0 +1,261 @@
+{
+  "_comment": "North is -Z, east is +X, units are metres. A yaw of 0 means facing north for spawns, and facing south (+Z) for gates. Gate mode 'walk' travels on touch, 'interact' needs the E key.",
+  "start_zone": "square",
+  "start_spawn": "default",
+  "lighting": {
+    "golden_hour": {"panorama": "res://assets/textures/sky.png", "sun_angle": [-36, -118], "sun_color": "#ffe2c0", "sun_energy": 0.7, "sky": "#cfc6b8", "ambient": "#b9a8b4", "ambient_energy": 0.38, "fog": 0.0009},
+    "covered": {"panorama": "res://assets/textures/sky.png", "ambient_from_colour": true, "sun_angle": [-68, 25], "sun_color": "#ffe9c8", "sun_energy": 0.85, "sky": "#dcc6a6", "ambient": "#d0b08a", "ambient_energy": 0.74, "fog": 0.0},
+    "night": {"sun_angle": [-50, -40], "sun_color": "#8ea4dc", "sun_energy": 0.2, "sky": "#10162c", "ambient": "#77698a", "ambient_energy": 0.5, "fog": 0.0},
+    "morning": {"panorama": "res://assets/textures/sky.png", "sun_angle": [-42, -50], "sun_color": "#fff0d4", "sun_energy": 0.5, "sky": "#b9d4e3", "ambient": "#a9b4c4", "ambient_energy": 0.4, "fog": 0.0011},
+    "indoor": {"sun_angle": [-60, 30], "sun_color": "#ffe2b8", "sun_energy": 0.0, "sky": "#4a3a2c", "ambient": "#ffdcb0", "ambient_energy": 0.55, "fog": 0.0}
+  },
+  "zones": {
+    "square": {
+      "scene": "res://scenes/zones/square.tscn",
+      "lighting": "golden_hour",
+      "spawns": {
+        "default": {"position": [31, 0, -44], "yaw": -40},
+        "from_bazaar": {"position": [0, 0, -133], "yaw": 180},
+        "from_concert": {"position": [-35, 0, -92.5], "yaw": -90},
+        "from_restaurant": {"position": [36, 0, -57.5], "yaw": 90},
+        "from_taxi": {"position": [32.5, 0, -127], "yaw": 160},
+        "from_cafe": {"position": [36, 0, -7.5], "yaw": 90},
+        "from_gaz": {"position": [36, 0, -32.5], "yaw": 90}
+      },
+      "gates": [
+        {"id": "bazaar_gate", "mode": "walk", "to": "bazaar", "spawn": "default", "position": [0, 0, -146], "yaw": 0, "size": [8, 5, 2], "sign": "bazaar", "sign_height": 9.55, "sign_offset": 6.08, "sign_board": [5.4, 1.45]},
+        {"id": "concert_passage", "mode": "walk", "to": "concert", "spawn": "default", "position": [-45, 0, -92.5], "yaw": 90, "size": [3.6, 4, 2], "sign": "concert", "sign_height": 3.62, "sign_offset": 5.2, "sign_board": [3.9, 1.02], "sign_scale": 0.72},
+        {"id": "restaurant_door", "mode": "interact", "to": "restaurant", "spawn": "default", "position": [41.2, 0.12, -57.5], "yaw": -90, "size": [2.6, 3, 3], "prompt": "prompt.enter", "sign": "restaurant", "sign_height": 3.62, "sign_offset": 1.42, "sign_board": [3.9, 1.02], "sign_scale": 0.72},
+        {"id": "cafe_door", "mode": "interact", "to": "cafe", "spawn": "default", "position": [41.2, 0.12, -7.5], "size": [2.6, 3, 3], "prompt": "prompt.enter", "sign": "cafe", "yaw": -90, "sign_height": 3.62, "sign_offset": 1.42, "sign_board": [3.9, 1.02], "sign_scale": 0.72},
+        {"id": "gaz_door", "mode": "interact", "to": "gaz_shop", "spawn": "default", "position": [41.2, 0.12, -32.5], "size": [2.6, 3, 3], "prompt": "prompt.enter", "sign": "gaz", "yaw": -90, "sign_height": 3.62, "sign_offset": 1.42, "sign_board": [3.9, 1.02], "sign_scale": 0.72}
+      ],
+      "signs": [
+        {"yaw": -90, "sign_height": 3.62, "sign_offset": 0.22, "sign_board": [3.9, 1.02], "sign_scale": 0.72, "sign": "handicrafts", "position": [40, 0, -77.5]},
+        {"yaw": 90, "sign_height": 3.62, "sign_offset": 0.22, "sign_board": [3.9, 1.02], "sign_scale": 0.72, "sign": "restaurant_2", "position": [-40, 0, -47.5]},
+        {"yaw": 90, "sign_height": 3.62, "sign_offset": 0.22, "sign_board": [3.9, 1.02], "sign_scale": 0.72, "sign": "handicrafts_2", "position": [-40, 0, -12.5]}
+      ],
+      "walkers": [
+        {"looks": ["man_1"], "path": [[30.5, -124], [34.5, -124], [34.5, 120], [30.5, 120]], "start": 0.1},
+        {"looks": ["woman_1", "woman_2"], "path": [[30.5, -124], [34.5, -124], [34.5, 120], [30.5, 120]], "start": 0.17},
+        {"looks": ["man_3"], "path": [[30.5, -124], [34.5, -124], [34.5, 120], [30.5, 120]], "start": 0.44},
+        {"looks": ["elder"], "path": [[30.5, -124], [34.5, -124], [34.5, 120], [30.5, 120]], "start": 0.62, "speed": 0.95},
+        {"looks": ["woman_3"], "path": [[30.5, -124], [34.5, -124], [34.5, 120], [30.5, 120]], "start": 0.86},
+        {"looks": ["man_2", "woman_1"], "path": [[-34.5, -124], [-30.5, -124], [-30.5, 120], [-34.5, 120]], "start": 0.2},
+        {"looks": ["man_1", "man_3"], "path": [[-34.5, -124], [-30.5, -124], [-30.5, 120], [-34.5, 120]], "start": 0.58},
+        {"looks": ["woman_2"], "path": [[-34.5, -124], [-30.5, -124], [-30.5, 120], [-34.5, 120]], "start": 0.8},
+        {"looks": ["woman_3", "woman_1"], "path": [[-1.4, -120], [1.4, -120], [1.4, -33], [-1.4, -33]], "start": 0.3},
+        {"looks": ["man_2"], "path": [[-1.4, -120], [1.4, -120], [1.4, -33], [-1.4, -33]], "start": 0.75},
+        {"looks": ["man_3", "woman_2"], "path": [[-26, -126], [26, -126], [26, -128.5], [-26, -128.5]], "start": 0.35},
+        {"looks": ["man_1"], "path": [[-26, 128], [26, 128], [26, 131], [-26, 131]], "start": 0.6}
+      ],
+      "people": [
+        {"look": "man_2", "move": "talk", "position": [35.8, 0, -66], "yaw": 60},
+        {"look": "man_1", "move": "idle", "position": [34.6, 0, -66.6], "yaw": -115},
+        {"look": "woman_2", "move": "talk", "position": [4.4, 0, -126], "yaw": 80},
+        {"look": "woman_1", "move": "idle", "position": [3.2, 0, -126.2], "yaw": -90},
+        {"look": "elder", "move": "sit", "position": [28.72, 0, -33], "yaw": -90},
+        {"look": "man_3", "move": "sit", "position": [28.72, 0, -65], "yaw": -90},
+        {"look": "woman_3", "move": "sit_talk", "position": [-28.72, 0, -20.4], "yaw": 90},
+        {"look": "woman_1", "move": "sit", "position": [-28.72, 0, -21.4], "yaw": 90},
+        {"look": "man_3", "move": "idle", "position": [30.2, 0, -132.7], "yaw": 180, "scenario": "taxi"},
+        {"look": "vendor", "move": "idle", "position": [14.5, 0, -29.2], "yaw": 180, "scenario": "shake", "reach": 3.2},
+        {"look": "woman_1", "move": "idle", "position": [30.4, 0, -83.9], "yaw": -120, "scenario": "directions"},
+        {"look": "man_1", "move": "idle", "position": [6, 0, 134.8], "yaw": 40, "scenario": "photo", "photo": {"id": "shah", "player": [0, 0, 133.2], "yaw": 0, "camera": [0.9, 1.25, 129.6], "look_at": [0, 4.6, 140]}},
+        {"look": "man_3", "move": "idle", "position": [33.2, 0, 24.5], "yaw": 120, "scenario": "photo", "photo": {"id": "lotfollah", "player": [35.6, 0, 32.5], "yaw": 90, "camera": [32.0, 1.25, 31.7], "look_at": [42, 4.4, 32.5]}},
+        {"look": "elder", "move": "idle", "position": [-33.2, 0, 25.0], "yaw": -120, "scenario": "photo", "photo": {"id": "ali_qapu", "player": [-35.6, 0, 35], "yaw": -90, "camera": [-32.0, 1.25, 35.9], "look_at": [-42, 4.6, 35]}},
+        {"look": "woman_1", "move": "sit_floor", "position": [8.0, 0.06, -63], "yaw": -60},
+        {"look": "man_1", "move": "sit_floor", "position": [9.7, 0.06, -63.6], "yaw": 70},
+        {"look": "woman_2", "move": "sit_floor", "position": [8.9, 0.06, -62.0], "yaw": 0},
+        {"look": "man_3", "move": "sit_floor", "position": [-9.6, 0.06, -45], "yaw": -80},
+        {"look": "woman_3", "move": "sit_floor", "position": [-8.2, 0.06, -45.2], "yaw": 85},
+        {"look": "man_2", "move": "wave", "position": [-14, 0, 60], "yaw": -40}
+      ]
+    },
+    "bazaar": {
+      "scene": "res://scenes/zones/bazaar.tscn",
+      "lighting": "covered",
+      "spawns": {
+        "default": {"position": [0, 0, -5], "yaw": -17},
+        "from_taxi": {"position": [9, 0, -140], "yaw": 60},
+        "from_rugs": {"position": [12.7, 0, -57.4], "yaw": 90},
+        "from_hotel": {"position": [0, 0, -153.6], "yaw": 180}
+      },
+      "gates": [
+        {"id": "square_gate", "mode": "walk", "to": "square", "spawn": "from_bazaar", "position": [0, 0, 1], "yaw": 180, "size": [7, 5, 2], "sign": "square", "sign_height": 4.6, "sign_offset": 0.6},
+        {"id": "rug_door", "mode": "interact", "to": "rug_shop", "spawn": "default", "position": [15.0, 0, -57.4], "yaw": -90, "size": [3.4, 3, 2.6], "prompt": "prompt.enter", "sign": "rugs", "sign_height": 3.75, "sign_offset": -0.1, "sign_board": [3.4, 1.0], "sign_scale": 0.72},
+        {"id": "hotel_door", "mode": "interact", "to": "hotel", "spawn": "default", "position": [0, 0, -158.4], "yaw": 0, "size": [3.4, 3, 3.0], "prompt": "prompt.enter"}
+      ],
+      "walkers": [
+        {"looks": ["man_1"], "path": [[4.54, -9.56], [7.45, -19.61], [9.95, -29.67], [11.87, -39.77], [13.09, -49.88], [13.5, -60.0], [13.09, -70.12], [11.87, -80.23], [9.95, -90.33], [7.45, -100.39], [4.54, -110.44], [4, -124], [-1, -126], [1.67, -109.56], [4.55, -99.61], [7.02, -89.67], [8.91, -79.77], [10.1, -69.88], [10.5, -60.0], [10.1, -50.12], [8.91, -40.23], [7.02, -30.33], [4.55, -20.39], [1.67, -10.44]], "start": 0.04, "speed": 1.1},
+        {"looks": ["woman_1", "woman_2"], "path": [[4.54, -9.56], [7.45, -19.61], [9.95, -29.67], [11.87, -39.77], [13.09, -49.88], [13.5, -60.0], [13.09, -70.12], [11.87, -80.23], [9.95, -90.33], [7.45, -100.39], [4.54, -110.44], [4, -124], [-1, -126], [1.67, -109.56], [4.55, -99.61], [7.02, -89.67], [8.91, -79.77], [10.1, -69.88], [10.5, -60.0], [10.1, -50.12], [8.91, -40.23], [7.02, -30.33], [4.55, -20.39], [1.67, -10.44]], "start": 0.13, "speed": 1.0},
+        {"looks": ["man_3"], "path": [[4.54, -9.56], [7.45, -19.61], [9.95, -29.67], [11.87, -39.77], [13.09, -49.88], [13.5, -60.0], [13.09, -70.12], [11.87, -80.23], [9.95, -90.33], [7.45, -100.39], [4.54, -110.44], [4, -124], [-1, -126], [1.67, -109.56], [4.55, -99.61], [7.02, -89.67], [8.91, -79.77], [10.1, -69.88], [10.5, -60.0], [10.1, -50.12], [8.91, -40.23], [7.02, -30.33], [4.55, -20.39], [1.67, -10.44]], "start": 0.27, "speed": 1.2},
+        {"looks": ["elder"], "path": [[4.54, -9.56], [7.45, -19.61], [9.95, -29.67], [11.87, -39.77], [13.09, -49.88], [13.5, -60.0], [13.09, -70.12], [11.87, -80.23], [9.95, -90.33], [7.45, -100.39], [4.54, -110.44], [4, -124], [-1, -126], [1.67, -109.56], [4.55, -99.61], [7.02, -89.67], [8.91, -79.77], [10.1, -69.88], [10.5, -60.0], [10.1, -50.12], [8.91, -40.23], [7.02, -30.33], [4.55, -20.39], [1.67, -10.44]], "start": 0.36, "speed": 0.9},
+        {"looks": ["woman_3"], "path": [[4.54, -9.56], [7.45, -19.61], [9.95, -29.67], [11.87, -39.77], [13.09, -49.88], [13.5, -60.0], [13.09, -70.12], [11.87, -80.23], [9.95, -90.33], [7.45, -100.39], [4.54, -110.44], [4, -124], [-1, -126], [1.67, -109.56], [4.55, -99.61], [7.02, -89.67], [8.91, -79.77], [10.1, -69.88], [10.5, -60.0], [10.1, -50.12], [8.91, -40.23], [7.02, -30.33], [4.55, -20.39], [1.67, -10.44]], "start": 0.47, "speed": 1.1},
+        {"looks": ["man_2", "woman_1"], "path": [[4.54, -9.56], [7.45, -19.61], [9.95, -29.67], [11.87, -39.77], [13.09, -49.88], [13.5, -60.0], [13.09, -70.12], [11.87, -80.23], [9.95, -90.33], [7.45, -100.39], [4.54, -110.44], [4, -124], [-1, -126], [1.67, -109.56], [4.55, -99.61], [7.02, -89.67], [8.91, -79.77], [10.1, -69.88], [10.5, -60.0], [10.1, -50.12], [8.91, -40.23], [7.02, -30.33], [4.55, -20.39], [1.67, -10.44]], "start": 0.6, "speed": 1.05},
+        {"looks": ["man_1", "man_3"], "path": [[4.54, -9.56], [7.45, -19.61], [9.95, -29.67], [11.87, -39.77], [13.09, -49.88], [13.5, -60.0], [13.09, -70.12], [11.87, -80.23], [9.95, -90.33], [7.45, -100.39], [4.54, -110.44], [4, -124], [-1, -126], [1.67, -109.56], [4.55, -99.61], [7.02, -89.67], [8.91, -79.77], [10.1, -69.88], [10.5, -60.0], [10.1, -50.12], [8.91, -40.23], [7.02, -30.33], [4.55, -20.39], [1.67, -10.44]], "start": 0.74, "speed": 1.1},
+        {"looks": ["woman_2"], "path": [[4.54, -9.56], [7.45, -19.61], [9.95, -29.67], [11.87, -39.77], [13.09, -49.88], [13.5, -60.0], [13.09, -70.12], [11.87, -80.23], [9.95, -90.33], [7.45, -100.39], [4.54, -110.44], [4, -124], [-1, -126], [1.67, -109.56], [4.55, -99.61], [7.02, -89.67], [8.91, -79.77], [10.1, -69.88], [10.5, -60.0], [10.1, -50.12], [8.91, -40.23], [7.02, -30.33], [4.55, -20.39], [1.67, -10.44]], "start": 0.88, "speed": 1.15}
+      ],
+      "people": [
+        {"look": "man_3", "move": "idle", "position": [15.0, 0, -139.2], "yaw": 90, "scenario": "taxi"},
+        {"look": "woman_1", "move": "sit", "position": [-10.42, 0, -141], "yaw": -90},
+        {"look": "woman_2", "move": "sit_talk", "position": [-10.42, 0, -140.2], "yaw": -90},
+        {"look": "man_1", "move": "idle", "position": [-1.2, 0, -156.6], "yaw": 180},
+        {"look": "elder", "move": "sit", "position": [2.42, 0, -141.3], "yaw": 90}
+      ]
+    },
+    "concert": {
+      "scene": "res://scenes/zones/concert.tscn",
+      "sound": "music_placeholder",
+      "music": "concert",
+      "lighting": "night",
+      "spawns": {
+        "default": {"position": [0, 0, 19], "yaw": 0}
+      },
+      "gates": [
+        {"id": "square_gate", "mode": "walk", "to": "square", "spawn": "from_concert", "position": [0, 0, 26], "yaw": 180, "size": [5, 4, 2], "sign": "square", "sign_height": 5.2, "sign_offset": 1.6}
+      ],
+      "people": [
+        {"look": "woman_2", "move": "idle", "position": [9.0, 0, 18.9], "yaw": 180, "scenario": "ticket_concert", "reach": 3.4},
+        {"look": "woman_1", "move": "sit", "position": [1.7, 0, -4.18], "yaw": 0, "scenario": "concert"},
+        {"look": "woman_3", "move": "idle", "position": [-2.6, 0, -11.6], "yaw": 180, "scenario": "song"},
+        {"look": "elder", "move": "sit", "position": [1.7, 0, -8.98], "yaw": 0},
+        {"look": "woman_2", "move": "sit", "position": [5.7, 0, -8.98], "yaw": 0},
+        {"look": "man_3", "move": "sit", "position": [6.7, 0, -8.98], "yaw": 0},
+        {"look": "elder", "move": "sit", "position": [-5.7, 0, -6.58], "yaw": 0},
+        {"look": "man_1", "move": "sit", "position": [-4.7, 0, -6.58], "yaw": 0},
+        {"look": "man_2", "move": "sit", "position": [-2.7, 0, -6.58], "yaw": 0},
+        {"look": "woman_2", "move": "sit", "position": [-1.7, 0, -6.58], "yaw": 0},
+        {"look": "man_3", "move": "sit_talk", "position": [1.7, 0, -6.58], "yaw": 0},
+        {"look": "elder", "move": "sit", "position": [3.7, 0, -6.58], "yaw": 0},
+        {"look": "man_2", "move": "sit", "position": [6.7, 0, -6.58], "yaw": 0},
+        {"look": "woman_3", "move": "sit", "position": [-4.7, 0, -4.18], "yaw": 0},
+        {"look": "man_3", "move": "sit_talk", "position": [3.7, 0, -4.18], "yaw": 0},
+        {"look": "woman_3", "move": "sit", "position": [4.7, 0, -4.18], "yaw": 0},
+        {"look": "man_1", "move": "sit", "position": [6.7, 0, -4.18], "yaw": 0},
+        {"look": "woman_1", "move": "sit", "position": [-6.7, 0, -1.78], "yaw": 0},
+        {"look": "man_3", "move": "sit", "position": [-3.7, 0, -1.78], "yaw": 0},
+        {"look": "elder", "move": "sit", "position": [-1.7, 0, -1.78], "yaw": 0},
+        {"look": "man_1", "move": "sit", "position": [1.7, 0, -1.78], "yaw": 0},
+        {"look": "man_2", "move": "sit", "position": [3.7, 0, -1.78], "yaw": 0},
+        {"look": "woman_3", "move": "sit_talk", "position": [6.7, 0, -1.78], "yaw": 0},
+        {"look": "elder", "move": "sit", "position": [-6.7, 0, 0.62], "yaw": 0},
+        {"look": "man_1", "move": "sit", "position": [-5.7, 0, 0.62], "yaw": 0},
+        {"look": "woman_2", "move": "sit", "position": [-2.7, 0, 0.62], "yaw": 0},
+        {"look": "elder", "move": "sit", "position": [2.7, 0, 0.62], "yaw": 0},
+        {"look": "man_2", "move": "sit", "position": [5.7, 0, 0.62], "yaw": 0},
+        {"look": "woman_2", "move": "sit", "position": [6.7, 0, 0.62], "yaw": 0},
+        {"look": "elder", "move": "sit", "position": [-4.7, 0, 3.02], "yaw": 0},
+        {"look": "woman_1", "move": "sit", "position": [-2.7, 0, 3.02], "yaw": 0},
+        {"look": "man_2", "move": "sit_talk", "position": [-1.7, 0, 3.02], "yaw": 0},
+        {"look": "woman_2", "move": "sit", "position": [1.7, 0, 3.02], "yaw": 0},
+        {"look": "woman_3", "move": "sit_talk", "position": [3.7, 0, 3.02], "yaw": 0}
+      ]
+    },
+    "atashgah": {
+      "scene": "res://scenes/zones/atashgah.tscn",
+      "lighting": "morning",
+      "spawns": {
+        "default": {"position": [-6.5, 0, 77], "yaw": -20}
+      },
+      "gates": [],
+      "info": [
+        {"position": [2.6, 26, 5.6], "yaw": 20, "title": "info.atashgah.title", "text": "info.atashgah.text"}
+      ],
+      "walkers": [
+        {"looks": ["woman_1", "man_1"], "path": [[-5, 70], [4, 68.5], [13, 79], [-4, 80]], "start": 0.4, "speed": 1.0}
+      ],
+      "people": [
+        {"look": "man_3", "move": "idle", "position": [-10.8, 0, 76.4], "yaw": -90, "scenario": "taxi"},
+        {"look": "woman_2", "move": "idle", "position": [6.5, 0, 63.9], "yaw": 180, "scenario": "ticket_atashgah", "reach": 3.4},
+        {"look": "elder", "move": "sit", "position": [9.42, 0, 71.6], "yaw": 90},
+        {"look": "man_1", "move": "talk", "position": [-4.6, 26, 5.6], "yaw": -60},
+        {"look": "woman_3", "move": "idle", "position": [-3.5, 26, 6.1], "yaw": 110}
+      ]
+    },
+    "drive": {
+      "scene": "res://scenes/zones/drive.tscn",
+      "lighting": "golden_hour",
+      "spawns": {
+        "default": {"position": [10.5, 0.14, 8], "yaw": 0}
+      },
+      "gates": []
+    },
+    "restaurant": {
+      "scene": "res://scenes/interiors/restaurant.tscn",
+      "lighting": "indoor",
+      "spawns": {
+        "default": {"position": [0, 0, 3], "yaw": 0}
+      },
+      "gates": [
+        {"id": "door", "mode": "interact", "to": "square", "spawn": "from_restaurant", "position": [0, 0, 5], "yaw": 180, "size": [2.2, 3, 2.4], "prompt": "prompt.leave", "sign": "exit", "sign_height": 3.2, "sign_offset": 0.2, "door": true}
+      ],
+      "people": [
+        {"look": "waitress", "move": "idle", "position": [1.1, 0, 0.4], "yaw": -160, "scenario": "restaurant"},
+        {"look": "man_1", "move": "sit", "position": [-3.6, 0, -0.55], "yaw": 0},
+        {"look": "woman_2", "move": "sit_talk", "position": [-3.6, 0, -2.45], "yaw": 180},
+        {"look": "man_3", "move": "sit_talk", "position": [3.6, 0, 2.45], "yaw": 0},
+        {"look": "elder", "move": "sit_floor", "position": [-1.0, 0.47, -3.75], "yaw": -90},
+        {"look": "woman_1", "move": "sit_floor", "position": [1.0, 0.47, -3.75], "yaw": 90}
+      ]
+    },
+    "cafe": {
+      "scene": "res://scenes/interiors/cafe.tscn",
+      "lighting": "indoor",
+      "spawns": {
+        "default": {"position": [0, 0, 3], "yaw": 0}
+      },
+      "gates": [
+        {"id": "door", "mode": "interact", "to": "square", "spawn": "from_cafe", "position": [0, 0, 5], "yaw": 180, "size": [2.2, 3, 2.4], "prompt": "prompt.leave", "sign": "exit", "sign_height": 3.2, "sign_offset": 0.2, "door": true}
+      ],
+      "people": [
+        {"look": "barista", "move": "idle", "position": [-1.2, 0, -4.0], "yaw": 180, "scenario": "cafe", "reach": 3.2},
+        {"look": "woman_1", "move": "sit_talk", "position": [3.55, 0, -1.2], "yaw": -90},
+        {"look": "woman_3", "move": "sit", "position": [5.05, 0, -1.2], "yaw": 90},
+        {"look": "man_2", "move": "sit", "position": [-4.8, 0, 1.2], "yaw": -90}
+      ]
+    },
+    "gaz_shop": {
+      "scene": "res://scenes/interiors/gaz_shop.tscn",
+      "lighting": "indoor",
+      "spawns": {
+        "default": {"position": [0, 0, 3], "yaw": 0}
+      },
+      "gates": [
+        {"id": "door", "mode": "interact", "to": "square", "spawn": "from_gaz", "position": [0, 0, 5], "yaw": 180, "size": [2.2, 3, 2.4], "prompt": "prompt.leave", "sign": "exit", "sign_height": 3.2, "sign_offset": 0.2, "door": true}
+      ],
+      "people": [
+        {"look": "elder", "move": "idle", "position": [0, 0, -4.0], "yaw": 180, "scenario": "gaz", "reach": 3.2},
+        {"look": "woman_2", "move": "idle", "position": [-4.4, 0, -1.6], "yaw": 80}
+      ]
+    },
+    "rug_shop": {
+      "scene": "res://scenes/interiors/rug_shop.tscn",
+      "lighting": "indoor",
+      "spawns": {
+        "default": {"position": [0, 0, 3], "yaw": 0}
+      },
+      "gates": [
+        {"id": "door", "mode": "interact", "to": "bazaar", "spawn": "from_rugs", "position": [0, 0, 5], "yaw": 180, "size": [2.2, 3, 2.4], "prompt": "prompt.leave", "sign": "exit", "sign_height": 3.2, "sign_offset": 0.2, "door": true}
+      ],
+      "people": [
+        {"look": "man_3", "move": "idle", "position": [0.9, 0, -1.6], "yaw": 180, "scenario": "rugs"},
+        {"look": "woman_2", "move": "idle", "position": [-4.2, 0, -1.0], "yaw": 90}
+      ]
+    },
+    "hotel": {
+      "scene": "res://scenes/interiors/hotel.tscn",
+      "lighting": "indoor",
+      "spawns": {
+        "default": {"position": [0, 0, 3], "yaw": 0}
+      },
+      "gates": [
+        {"id": "door", "mode": "interact", "to": "bazaar", "spawn": "from_hotel", "position": [0, 0, 5], "yaw": 180, "size": [2.2, 3, 2.4], "prompt": "prompt.leave", "sign": "exit", "sign_height": 3.2, "sign_offset": 0.2, "door": true}
+      ],
+      "people": [
+        {"look": "woman_3", "move": "idle", "position": [0, 0, -4.0], "yaw": 180, "scenario": "hotel", "reach": 3.2},
+        {"look": "man_2", "move": "sit", "position": [-5.35, 0, 0.55], "yaw": -90},
+        {"look": "woman_1", "move": "sit_talk", "position": [-5.35, 0, -0.45], "yaw": -90}
+      ]
+    }
+  }
+}

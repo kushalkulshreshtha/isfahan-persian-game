@@ -1,0 +1,180 @@
+{
+ "id": "hotel",
+ "title": "A room for two nights",
+ "goal": "Check in at the hotel",
+ "place": "hotel",
+ "icon": "key",
+ "speakers": {
+  "receptionist": "Receptionist",
+  "player": "You"
+ },
+ "voices": {
+  "receptionist": "woman"
+ },
+ "goals": [
+  {
+   "id": "room",
+   "english": "Ask for a single room"
+  },
+  {
+   "id": "breakfast",
+   "english": "Ask about breakfast"
+  },
+  {
+   "id": "checkout",
+   "english": "Ask when to check out"
+  }
+ ],
+ "lines": [
+  {
+   "id": "r1",
+   "speaker": "receptionist",
+   "colloquial": "سلام، خوش اومدین. رزرو دارین؟",
+   "translit": "Salām, khosh umadin. Rezerv dārin?",
+   "english": "Hello, welcome. Do you have a reservation?",
+   "formal": "سلام، خوش آمدید. رزرو دارید؟",
+   "audio_id": "hotel_r1",
+   "needs_review": true
+  },
+  {
+   "id": "p2",
+   "speaker": "player",
+   "colloquial": "نه، یه اتاق یک‌تخته برای دو شب می‌خوام.",
+   "translit": "Na, ye otāgh-e yek-takhte barāye do shab mikhām.",
+   "english": "No, I'd like a single room for two nights.",
+   "formal": "نه، یک اتاق یک‌تخته برای دو شب می‌خواهم.",
+   "audio_id": "hotel_p2",
+   "needs_review": true
+  },
+  {
+   "id": "r3",
+   "speaker": "receptionist",
+   "colloquial": "پاسپورتتون لطفاً.",
+   "translit": "Pāsportetun lotfan.",
+   "english": "Your passport, please.",
+   "formal": "پاسپورتتان لطفاً.",
+   "audio_id": "hotel_r3",
+   "needs_review": true
+  },
+  {
+   "id": "p4",
+   "speaker": "player",
+   "colloquial": "صبحونه داره؟",
+   "translit": "Sobhune dāre?",
+   "english": "Does it include breakfast?",
+   "formal": "صبحانه دارد؟",
+   "audio_id": "hotel_p4",
+   "needs_review": true
+  },
+  {
+   "id": "r5",
+   "speaker": "receptionist",
+   "colloquial": "بله، صبحونه از هفت تا دهه.",
+   "translit": "Bale, sobhune az haft tā dah-e.",
+   "english": "Yes, breakfast is from seven to ten.",
+   "formal": "بله، صبحانه از هفت تا ده است.",
+   "audio_id": "hotel_r5",
+   "needs_review": true
+  },
+  {
+   "id": "r6",
+   "speaker": "receptionist",
+   "colloquial": "اتاقتون طبقه‌ی دومه. این کلیدتونه.",
+   "translit": "Otāghetun tabaghe-ye dovvom-e. In kilidetun-e.",
+   "english": "Your room is on the second floor. Here's your key.",
+   "formal": "اتاقتان طبقه‌ی دوم است. این کلیدتان است.",
+   "audio_id": "hotel_r6",
+   "needs_review": true
+  },
+  {
+   "id": "p7",
+   "speaker": "player",
+   "colloquial": "ساعت چند باید تحویل بدم؟",
+   "translit": "Sā'at-e chand bāyad tahvil bedam?",
+   "english": "What time is checkout?",
+   "formal": "ساعت چند باید تحویل بدهم؟",
+   "audio_id": "hotel_p7",
+   "needs_review": true
+  },
+  {
+   "id": "r8",
+   "speaker": "receptionist",
+   "colloquial": "تا ساعت دوازده.",
+   "translit": "Tā sā'at-e davāzdah.",
+   "english": "By twelve o'clock.",
+   "formal": "تا ساعت دوازده.",
+   "audio_id": "hotel_r8",
+   "needs_review": true
+  }
+ ],
+ "first": "hello",
+ "steps": {
+  "hello": {
+   "kind": "say",
+   "line": "r1",
+   "next": "room"
+  },
+  "room": {
+   "kind": "choose",
+   "right": [
+    {
+     "line": "p2",
+     "next": "passport",
+     "goal": "room"
+    }
+   ]
+  },
+  "passport": {
+   "kind": "say",
+   "line": "r3",
+   "next": "handover"
+  },
+  "handover": {
+   "kind": "note",
+   "text": "You hand over your passport, and she writes down your name.",
+   "next": "breakfast"
+  },
+  "breakfast": {
+   "kind": "choose",
+   "right": [
+    {
+     "line": "p4",
+     "next": "hours",
+     "goal": "breakfast"
+    }
+   ],
+   "avoid": [
+    "p7"
+   ]
+  },
+  "hours": {
+   "kind": "say",
+   "line": "r5",
+   "next": "key"
+  },
+  "key": {
+   "kind": "say",
+   "line": "r6",
+   "next": "checkout",
+   "move": "give"
+  },
+  "checkout": {
+   "kind": "choose",
+   "right": [
+    {
+     "line": "p7",
+     "next": "noon",
+     "goal": "checkout"
+    }
+   ]
+  },
+  "noon": {
+   "kind": "say",
+   "line": "r8",
+   "next": "end"
+  },
+  "end": {
+   "kind": "end"
+  }
+ }
+}

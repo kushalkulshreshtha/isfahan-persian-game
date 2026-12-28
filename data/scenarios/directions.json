@@ -1,0 +1,220 @@
+{
+ "id": "directions",
+ "title": "Finding the way",
+ "goal": "Ask a passer-by for directions",
+ "place": "square",
+ "icon": "compass",
+ "speakers": {
+  "passerby": "Passer-by",
+  "player": "You"
+ },
+ "voices": {
+  "passerby": "woman"
+ },
+ "goals": [
+  {
+   "id": "where",
+   "english": "Ask where a place is"
+  },
+  {
+   "id": "far",
+   "english": "Ask if it is far"
+  }
+ ],
+ "lines": [
+  {
+   "id": "p1",
+   "speaker": "player",
+   "colloquial": "ببخشید، عالی‌قاپو کجاست؟",
+   "translit": "Bebakhshid, Āli Ghāpu kojāst?",
+   "english": "Excuse me, where is Ali Qapu?",
+   "formal": "ببخشید، عالی‌قاپو کجاست؟",
+   "audio_id": "directions_p1",
+   "needs_review": true,
+   "pattern": {
+    "colloquial": "ببخشید، {place} کجاست؟",
+    "translit": "Bebakhshid, {place} kojāst?",
+    "english": "Excuse me, where is {place}?",
+    "formal": "ببخشید، {place} کجاست؟"
+   }
+  },
+  {
+   "id": "n2",
+   "speaker": "passerby",
+   "colloquial": "مستقیم برین، بعد سمت راست.",
+   "translit": "Mostaghim berin, ba'd samt-e rāst.",
+   "english": "Go straight, then to the right.",
+   "formal": "مستقیم بروید، بعد سمت راست.",
+   "audio_id": "directions_n2",
+   "needs_review": true
+  },
+  {
+   "id": "n2_left",
+   "speaker": "passerby",
+   "colloquial": "مستقیم برین، بعد سمت چپ.",
+   "translit": "Mostaghim berin, ba'd samt-e chap.",
+   "english": "Go straight, then to the left.",
+   "formal": "مستقیم بروید، بعد سمت چپ.",
+   "audio_id": "directions_n2_left",
+   "needs_review": true
+  },
+  {
+   "id": "p3",
+   "speaker": "player",
+   "colloquial": "خیلی دوره؟",
+   "translit": "Kheyli dur-e?",
+   "english": "Is it far?",
+   "formal": "خیلی دور است؟",
+   "audio_id": "directions_p3",
+   "needs_review": true
+  },
+  {
+   "id": "n4",
+   "speaker": "passerby",
+   "colloquial": "نه، پنج دقیقه پیاده‌ست.",
+   "translit": "Na, panj daghighe piyāde-st.",
+   "english": "No, five minutes on foot.",
+   "formal": "نه، پنج دقیقه پیاده است.",
+   "audio_id": "directions_n4",
+   "needs_review": true
+  }
+ ],
+ "menu": [
+  {
+   "id": "ali_qapu",
+   "kind": "place",
+   "persian": "عالی‌قاپو",
+   "translit": "Āli Ghāpu",
+   "english": "Ali Qapu",
+   "audio_id": "place_ali_qapu",
+   "needs_review": true,
+   "marker": [
+    -40,
+    35
+   ],
+   "order": {
+    "persian": "عالی‌قاپو",
+    "translit": "Āli Ghāpu",
+    "english": "Ali Qapu"
+   }
+  },
+  {
+   "id": "bazaar",
+   "kind": "place",
+   "persian": "بازار",
+   "translit": "Bāzār",
+   "english": "the bazaar",
+   "audio_id": "place_bazaar",
+   "needs_review": true,
+   "marker": [
+    0,
+    -140
+   ],
+   "order": {
+    "persian": "بازار",
+    "translit": "bāzār",
+    "english": "the bazaar"
+   }
+  },
+  {
+   "id": "hotel",
+   "kind": "place",
+   "persian": "هتل",
+   "translit": "Hotel",
+   "english": "the hotel",
+   "audio_id": "place_hotel",
+   "needs_review": true,
+   "marker": [
+    0,
+    -146
+   ],
+   "order": {
+    "persian": "هتل",
+    "translit": "hotel",
+    "english": "the hotel"
+   }
+  }
+ ],
+ "first": "where",
+ "steps": {
+  "where": {
+   "kind": "order",
+   "line": "p1",
+   "pick": [
+    "place"
+   ],
+   "title": "talk.pick_place",
+   "goal": "where",
+   "next": "turn"
+  },
+  "turn": {
+   "kind": "stage",
+   "player": {
+    "position": [
+     31.2,
+     0,
+     -85
+    ],
+    "yaw": 90
+   },
+   "npc": {
+    "position": [
+     30.2,
+     0,
+     -83.0
+    ],
+    "yaw": -100,
+    "move": "talk"
+   },
+   "camera": {
+    "position": [
+     34.6,
+     2.1,
+     -86.6
+    ],
+    "look_at": [
+     24,
+     1.3,
+     -84.4
+    ]
+   },
+   "next": "right",
+   "next_by_item": {
+    "ali_qapu": "left"
+   }
+  },
+  "right": {
+   "kind": "say",
+   "line": "n2",
+   "next": "far"
+  },
+  "left": {
+   "kind": "say",
+   "line": "n2_left",
+   "next": "far"
+  },
+  "far": {
+   "kind": "choose",
+   "right": [
+    {
+     "line": "p3",
+     "next": "near",
+     "goal": "far"
+    }
+   ]
+  },
+  "near": {
+   "kind": "say",
+   "line": "n4",
+   "next": "marker"
+  },
+  "marker": {
+   "kind": "marker",
+   "text": "The place is now marked on your map.",
+   "next": "end"
+  },
+  "end": {
+   "kind": "end"
+  }
+ }
+}

@@ -1,0 +1,231 @@
+{
+ "id": "rugs",
+ "title": "A rug from the bazaar",
+ "goal": "Haggle for a rug",
+ "place": "rugs",
+ "icon": "rug",
+ "unit": "price_million",
+ "speakers": {
+  "vendor": "Rug seller",
+  "player": "You"
+ },
+ "voices": {
+  "vendor": "man"
+ },
+ "goals": [
+  {
+   "id": "ask",
+   "english": "Choose a rug and ask the price"
+  },
+  {
+   "id": "deal",
+   "english": "Agree on a price"
+  },
+  {
+   "id": "pay",
+   "english": "Pay"
+  }
+ ],
+ "lines": [
+  {
+   "id": "v1",
+   "speaker": "vendor",
+   "colloquial": "خوش اومدین، بفرمایین داخل!",
+   "translit": "Khosh umadin, befarmāyin dākhel!",
+   "english": "Welcome, come on in!",
+   "formal": "خوش آمدید، بفرمایید داخل!",
+   "audio_id": "rugs_v1",
+   "needs_review": true
+  },
+  {
+   "id": "p2",
+   "speaker": "player",
+   "colloquial": "این فرش چنده؟",
+   "translit": "In farsh chande?",
+   "english": "How much is this rug?",
+   "formal": "این فرش چند است؟",
+   "audio_id": "rugs_p2",
+   "needs_review": true
+  },
+  {
+   "id": "v3",
+   "speaker": "vendor",
+   "colloquial": "این دست‌بافه، ابریشمه.",
+   "translit": "In dast-bāf-e, abrisham-e.",
+   "english": "It's handwoven, silk.",
+   "formal": "این دست‌باف است، ابریشم است.",
+   "audio_id": "rugs_v3",
+   "needs_review": true
+  },
+  {
+   "id": "p5",
+   "speaker": "player",
+   "colloquial": "خیلی گرونه!",
+   "translit": "Kheyli gerune!",
+   "english": "That's very expensive!",
+   "formal": "خیلی گران است!",
+   "audio_id": "rugs_p5",
+   "needs_review": true
+  },
+  {
+   "id": "v6",
+   "speaker": "vendor",
+   "colloquial": "برای شما تخفیف می‌دم.",
+   "translit": "Barāye shomā takhfif midam.",
+   "english": "For you, I'll give a discount.",
+   "formal": "برای شما تخفیف می‌دهم.",
+   "audio_id": "rugs_v6",
+   "needs_review": true
+  },
+  {
+   "id": "p7",
+   "speaker": "player",
+   "colloquial": "آخرش چنده؟",
+   "translit": "Ākharesh chande?",
+   "english": "What's your final price?",
+   "formal": "قیمت آخرش چند است؟",
+   "audio_id": "rugs_p7",
+   "needs_review": true
+  },
+  {
+   "id": "p8",
+   "speaker": "player",
+   "colloquial": "یه کم دیگه تخفیف بدین.",
+   "translit": "Ye kam dige takhfif bedin.",
+   "english": "Give a bit more discount, please.",
+   "formal": "کمی دیگر تخفیف بدهید.",
+   "audio_id": "rugs_p8",
+   "needs_review": true
+  },
+  {
+   "id": "v9",
+   "speaker": "vendor",
+   "colloquial": "باشه، قبول.",
+   "translit": "Bāshe, ghabul.",
+   "english": "OK, deal.",
+   "formal": "باشد، قبول.",
+   "audio_id": "rugs_v9",
+   "needs_review": true
+  },
+  {
+   "id": "p10",
+   "speaker": "player",
+   "colloquial": "می‌تونین بفرستینش هند؟",
+   "translit": "Mitunin beferestinesh Hend?",
+   "english": "Can you ship it to India?",
+   "formal": "می‌توانید آن را به هند بفرستید؟",
+   "audio_id": "rugs_p10",
+   "needs_review": true
+  }
+ ],
+ "menu": [
+  {
+   "id": "rug_red",
+   "kind": "rug",
+   "english": "A red rug",
+   "about": "2 by 3 metres. Red field, navy border, round medallion.",
+   "price": "rug_red"
+  },
+  {
+   "id": "rug_navy",
+   "kind": "rug",
+   "english": "A navy rug",
+   "about": "2 by 3 metres. Navy field, red border, round medallion.",
+   "price": "rug_navy"
+  },
+  {
+   "id": "rug_cream",
+   "kind": "rug",
+   "english": "A cream rug",
+   "about": "2 by 3 metres. Cream field, green border, round medallion.",
+   "price": "rug_cream"
+  },
+  {
+   "id": "rug_turquoise",
+   "kind": "rug",
+   "english": "A turquoise rug",
+   "about": "2 by 3 metres. Turquoise field, navy border, round medallion.",
+   "price": "rug_turquoise"
+  }
+ ],
+ "first": "tip",
+ "steps": {
+  "tip": {
+   "kind": "note",
+   "text": "In the bazaar, the first price is an opening move. Counter politely, smile, and be ready to walk away.",
+   "next": "welcome"
+  },
+  "welcome": {
+   "kind": "say",
+   "line": "v1",
+   "next": "browse"
+  },
+  "browse": {
+   "kind": "browse",
+   "next": "ask"
+  },
+  "ask": {
+   "kind": "choose",
+   "right": [
+    {
+     "line": "p2",
+     "next": "silk",
+     "goal": "ask"
+    }
+   ],
+   "avoid": [
+    "p7"
+   ]
+  },
+  "silk": {
+   "kind": "say",
+   "line": "v3",
+   "next": "haggle"
+  },
+  "haggle": {
+   "kind": "haggle",
+   "goal": "deal",
+   "next": "deal",
+   "lost": "goodbye"
+  },
+  "goodbye": {
+   "kind": "note",
+   "text": "The rug seller smiles, shakes his head and folds the rug away. No hard feelings: you can come back and try again.",
+   "next": "stop"
+  },
+  "stop": {
+   "kind": "stop"
+  },
+  "deal": {
+   "kind": "say",
+   "line": "v9",
+   "next": "ship",
+   "move": "give"
+  },
+  "ship": {
+   "kind": "choose",
+   "right": [
+    {
+     "line": "p10",
+     "next": "shipped"
+    }
+   ],
+   "avoid": [
+    "p8"
+   ]
+  },
+  "shipped": {
+   "kind": "note",
+   "text": "He nods, and writes down your address.",
+   "next": "pay"
+  },
+  "pay": {
+   "kind": "pay",
+   "goal": "pay",
+   "next": "end"
+  },
+  "end": {
+   "kind": "end"
+  }
+ }
+}

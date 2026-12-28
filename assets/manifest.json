@@ -1,0 +1,1069 @@
+{
+  "assets": [
+    {
+      "id": "horse",
+      "type": "animal",
+      "source": "tools/assets/carriage_kit.py",
+      "output": "assets/models/people/horse.glb",
+      "triangles": 3320,
+      "moves": "horse_moves"
+    },
+    {
+      "id": "symbols",
+      "type": "font",
+      "source": "tools/assets/symbol_font.py",
+      "output": "assets/fonts/Symbols.ttf"
+    },
+    {
+      "id": "icon",
+      "type": "icon",
+      "source": "tools/assets/icon.py",
+      "output": "assets/icon/icon.png"
+    },
+    {
+      "id": "ali_qapu",
+      "type": "model",
+      "source": "tools/assets/landmarks.py",
+      "output": "assets/models/ali_qapu.glb",
+      "triangles": 10826,
+      "ao": "assets/models/ali_qapu_ao.png"
+    },
+    {
+      "id": "arcade_corner",
+      "type": "model",
+      "source": "tools/assets/arcade_kit.py",
+      "output": "assets/models/arcade_corner.glb",
+      "triangles": 52,
+      "ao": "assets/models/arcade_corner_ao.png"
+    },
+    {
+      "id": "arcade_ground",
+      "type": "model",
+      "source": "tools/assets/arcade_kit.py",
+      "output": "assets/models/arcade_ground.glb",
+      "triangles": 496,
+      "ao": "assets/models/arcade_ground_ao.png"
+    },
+    {
+      "id": "arcade_passage",
+      "type": "model",
+      "source": "tools/assets/arcade_kit.py",
+      "output": "assets/models/arcade_passage.glb",
+      "triangles": 426,
+      "ao": "assets/models/arcade_passage_ao.png"
+    },
+    {
+      "id": "arcade_upper",
+      "type": "model",
+      "source": "tools/assets/arcade_kit.py",
+      "output": "assets/models/arcade_upper.glb",
+      "triangles": 1518,
+      "ao": "assets/models/arcade_upper_ao.png"
+    },
+    {
+      "id": "awning",
+      "type": "model",
+      "source": "tools/assets/arcade_kit.py",
+      "output": "assets/models/awning.glb",
+      "triangles": 248,
+      "ao": "assets/models/awning_ao.png"
+    },
+    {
+      "id": "back_shelf",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/back_shelf.glb",
+      "triangles": 3570,
+      "ao": "assets/models/back_shelf_ao.png"
+    },
+    {
+      "id": "bazaar_bay",
+      "type": "model",
+      "source": "tools/assets/bazaar_kit.py",
+      "output": "assets/models/bazaar_bay.glb",
+      "triangles": 500,
+      "ao": "assets/models/bazaar_bay_ao.png"
+    },
+    {
+      "id": "bazaar_lamp",
+      "type": "model",
+      "source": "tools/assets/bazaar_kit.py",
+      "output": "assets/models/bazaar_lamp.glb",
+      "triangles": 168
+    },
+    {
+      "id": "bench",
+      "type": "model",
+      "source": "tools/assets/garden_kit.py",
+      "output": "assets/models/bench.glb",
+      "triangles": 220,
+      "ao": "assets/models/bench_ao.png"
+    },
+    {
+      "id": "bread_basket",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/bread_basket.glb",
+      "triangles": 160
+    },
+    {
+      "id": "bush",
+      "type": "model",
+      "source": "tools/assets/arcade_kit.py",
+      "output": "assets/models/bush.glb",
+      "triangles": 372
+    },
+    {
+      "id": "cafe_counter",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/cafe_counter.glb",
+      "triangles": 724,
+      "ao": "assets/models/cafe_counter_ao.png"
+    },
+    {
+      "id": "cafe_table",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/cafe_table.glb",
+      "triangles": 256,
+      "ao": "assets/models/cafe_table_ao.png"
+    },
+    {
+      "id": "car_body",
+      "type": "model",
+      "source": "tools/assets/garden_kit.py",
+      "output": "assets/models/car_body.glb",
+      "triangles": 174,
+      "ao": "assets/models/car_body_ao.png"
+    },
+    {
+      "id": "car_wheel",
+      "type": "model",
+      "source": "tools/assets/garden_kit.py",
+      "output": "assets/models/car_wheel.glb",
+      "triangles": 128
+    },
+    {
+      "id": "car_white",
+      "type": "model",
+      "source": "tools/assets/garden_kit.py",
+      "output": "assets/models/car_white.glb",
+      "triangles": 494,
+      "ao": "assets/models/car_white_ao.png"
+    },
+    {
+      "id": "carriage",
+      "type": "model",
+      "source": "tools/assets/carriage_kit.py",
+      "output": "assets/models/carriage.glb",
+      "triangles": 374,
+      "ao": "assets/models/carriage_ao.png"
+    },
+    {
+      "id": "carriage_wheel",
+      "type": "model",
+      "source": "tools/assets/carriage_kit.py",
+      "output": "assets/models/carriage_wheel.glb",
+      "triangles": 264,
+      "ao": "assets/models/carriage_wheel_ao.png"
+    },
+    {
+      "id": "cart",
+      "type": "model",
+      "source": "tools/assets/garden_kit.py",
+      "output": "assets/models/cart.glb",
+      "triangles": 754,
+      "ao": "assets/models/cart_ao.png"
+    },
+    {
+      "id": "chair",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/chair.glb",
+      "triangles": 82,
+      "ao": "assets/models/chair_ao.png"
+    },
+    {
+      "id": "coffee_cup",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/coffee_cup.glb",
+      "triangles": 216
+    },
+    {
+      "id": "concert_backdrop",
+      "type": "model",
+      "source": "tools/assets/concert_kit.py",
+      "output": "assets/models/concert_backdrop.glb",
+      "triangles": 2146,
+      "ao": "assets/models/concert_backdrop_ao.png"
+    },
+    {
+      "id": "concert_chair",
+      "type": "model",
+      "source": "tools/assets/concert_kit.py",
+      "output": "assets/models/concert_chair.glb",
+      "triangles": 80,
+      "ao": "assets/models/concert_chair_ao.png"
+    },
+    {
+      "id": "dining_table",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/dining_table.glb",
+      "triangles": 58,
+      "ao": "assets/models/dining_table_ao.png"
+    },
+    {
+      "id": "drink_jug",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/drink_jug.glb",
+      "triangles": 180
+    },
+    {
+      "id": "espresso_machine",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/espresso_machine.glb",
+      "triangles": 442,
+      "ao": "assets/models/espresso_machine_ao.png"
+    },
+    {
+      "id": "fire_temple",
+      "type": "model",
+      "source": "tools/assets/city_kit.py",
+      "output": "assets/models/fire_temple.glb",
+      "triangles": 1288,
+      "ao": "assets/models/fire_temple_ao.png"
+    },
+    {
+      "id": "flower_bed",
+      "type": "model",
+      "source": "tools/assets/garden_kit.py",
+      "output": "assets/models/flower_bed.glb",
+      "triangles": 274
+    },
+    {
+      "id": "fountain",
+      "type": "model",
+      "source": "tools/assets/garden_kit.py",
+      "output": "assets/models/fountain.glb",
+      "triangles": 660,
+      "ao": "assets/models/fountain_ao.png"
+    },
+    {
+      "id": "gaz_box",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/gaz_box.glb",
+      "triangles": 56
+    },
+    {
+      "id": "gaz_plate",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/gaz_plate.glb",
+      "triangles": 1110
+    },
+    {
+      "id": "gaz_shelf",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/gaz_shelf.glb",
+      "triangles": 5294
+    },
+    {
+      "id": "hedge",
+      "type": "model",
+      "source": "tools/assets/garden_kit.py",
+      "output": "assets/models/hedge.glb",
+      "triangles": 250
+    },
+    {
+      "id": "hotel",
+      "type": "model",
+      "source": "tools/assets/bazaar_kit.py",
+      "output": "assets/models/hotel.glb",
+      "triangles": 6470,
+      "ao": "assets/models/hotel_ao.png"
+    },
+    {
+      "id": "house_1",
+      "type": "model",
+      "source": "tools/assets/city_kit.py",
+      "output": "assets/models/house_1.glb",
+      "triangles": 478,
+      "ao": "assets/models/house_1_ao.png"
+    },
+    {
+      "id": "house_2",
+      "type": "model",
+      "source": "tools/assets/city_kit.py",
+      "output": "assets/models/house_2.glb",
+      "triangles": 348,
+      "ao": "assets/models/house_2_ao.png"
+    },
+    {
+      "id": "house_3",
+      "type": "model",
+      "source": "tools/assets/city_kit.py",
+      "output": "assets/models/house_3.glb",
+      "triangles": 660,
+      "ao": "assets/models/house_3_ao.png"
+    },
+    {
+      "id": "kebab_plate",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/kebab_plate.glb",
+      "triangles": 410
+    },
+    {
+      "id": "key_board",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/key_board.glb",
+      "triangles": 1842,
+      "ao": "assets/models/key_board_ao.png"
+    },
+    {
+      "id": "lamp_post",
+      "type": "model",
+      "source": "tools/assets/garden_kit.py",
+      "output": "assets/models/lamp_post.glb",
+      "triangles": 384,
+      "ao": "assets/models/lamp_post_ao.png"
+    },
+    {
+      "id": "lantern",
+      "type": "model",
+      "source": "tools/assets/arcade_kit.py",
+      "output": "assets/models/lantern.glb",
+      "triangles": 98,
+      "ao": "assets/models/lantern_ao.png"
+    },
+    {
+      "id": "light_shaft",
+      "type": "model",
+      "source": "tools/assets/bazaar_kit.py",
+      "output": "assets/models/light_shaft.glb",
+      "triangles": 40
+    },
+    {
+      "id": "light_string",
+      "type": "model",
+      "source": "tools/assets/concert_kit.py",
+      "output": "assets/models/light_string.glb",
+      "triangles": 1224
+    },
+    {
+      "id": "lotfollah_mosque",
+      "type": "model",
+      "source": "tools/assets/landmarks.py",
+      "output": "assets/models/lotfollah_mosque.glb",
+      "triangles": 4052,
+      "ao": "assets/models/lotfollah_mosque_ao.png"
+    },
+    {
+      "id": "musician_seat",
+      "type": "model",
+      "source": "tools/assets/concert_kit.py",
+      "output": "assets/models/musician_seat.glb",
+      "triangles": 20,
+      "ao": "assets/models/musician_seat_ao.png"
+    },
+    {
+      "id": "pendant_lamp",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/pendant_lamp.glb",
+      "triangles": 218
+    },
+    {
+      "id": "pigeon",
+      "type": "model",
+      "source": "tools/assets/carriage_kit.py",
+      "output": "assets/models/pigeon.glb",
+      "triangles": 232
+    },
+    {
+      "id": "planter",
+      "type": "model",
+      "source": "tools/assets/garden_kit.py",
+      "output": "assets/models/planter.glb",
+      "triangles": 234
+    },
+    {
+      "id": "pot_plant",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/pot_plant.glb",
+      "triangles": 186
+    },
+    {
+      "id": "qeysarieh_gate",
+      "type": "model",
+      "source": "tools/assets/landmarks.py",
+      "output": "assets/models/qeysarieh_gate.glb",
+      "triangles": 3454,
+      "ao": "assets/models/qeysarieh_gate_ao.png"
+    },
+    {
+      "id": "reception_desk",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/reception_desk.glb",
+      "triangles": 298,
+      "ao": "assets/models/reception_desk_ao.png"
+    },
+    {
+      "id": "rock_1",
+      "type": "model",
+      "source": "tools/assets/city_kit.py",
+      "output": "assets/models/rock_1.glb",
+      "triangles": 90
+    },
+    {
+      "id": "rock_2",
+      "type": "model",
+      "source": "tools/assets/city_kit.py",
+      "output": "assets/models/rock_2.glb",
+      "triangles": 90
+    },
+    {
+      "id": "roofline",
+      "type": "model",
+      "source": "tools/assets/arcade_kit.py",
+      "output": "assets/models/roofline.glb",
+      "triangles": 188,
+      "ao": "assets/models/roofline_ao.png"
+    },
+    {
+      "id": "room_ceiling",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/room_ceiling.glb",
+      "triangles": 20
+    },
+    {
+      "id": "room_door",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/room_door.glb",
+      "triangles": 152,
+      "ao": "assets/models/room_door_ao.png"
+    },
+    {
+      "id": "room_niche",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/room_niche.glb",
+      "triangles": 808,
+      "ao": "assets/models/room_niche_ao.png"
+    },
+    {
+      "id": "room_plain",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/room_plain.glb",
+      "triangles": 24,
+      "ao": "assets/models/room_plain_ao.png"
+    },
+    {
+      "id": "room_window",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/room_window.glb",
+      "triangles": 736,
+      "ao": "assets/models/room_window_ao.png"
+    },
+    {
+      "id": "rug_pile",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/rug_pile.glb",
+      "triangles": 320,
+      "ao": "assets/models/rug_pile_ao.png"
+    },
+    {
+      "id": "rug_rolls",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/rug_rolls.glb",
+      "triangles": 216,
+      "ao": "assets/models/rug_rolls_ao.png"
+    },
+    {
+      "id": "ruin_wall_1",
+      "type": "model",
+      "source": "tools/assets/city_kit.py",
+      "output": "assets/models/ruin_wall_1.glb",
+      "triangles": 100,
+      "ao": "assets/models/ruin_wall_1_ao.png"
+    },
+    {
+      "id": "ruin_wall_2",
+      "type": "model",
+      "source": "tools/assets/city_kit.py",
+      "output": "assets/models/ruin_wall_2.glb",
+      "triangles": 70,
+      "ao": "assets/models/ruin_wall_2_ao.png"
+    },
+    {
+      "id": "samovar",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/samovar.glb",
+      "triangles": 672,
+      "ao": "assets/models/samovar_ao.png"
+    },
+    {
+      "id": "santur",
+      "type": "model",
+      "source": "tools/assets/concert_kit.py",
+      "output": "assets/models/santur.glb",
+      "triangles": 258
+    },
+    {
+      "id": "shah_mosque",
+      "type": "model",
+      "source": "tools/assets/landmarks.py",
+      "output": "assets/models/shah_mosque.glb",
+      "triangles": 8436,
+      "ao": "assets/models/shah_mosque_ao.png"
+    },
+    {
+      "id": "shake_glass",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/shake_glass.glb",
+      "triangles": 360
+    },
+    {
+      "id": "shop_door",
+      "type": "model",
+      "source": "tools/assets/arcade_kit.py",
+      "output": "assets/models/shop_door.glb",
+      "triangles": 242,
+      "ao": "assets/models/shop_door_ao.png"
+    },
+    {
+      "id": "shop_shutter",
+      "type": "model",
+      "source": "tools/assets/arcade_kit.py",
+      "output": "assets/models/shop_shutter.glb",
+      "triangles": 38,
+      "ao": "assets/models/shop_shutter_ao.png"
+    },
+    {
+      "id": "shop_window",
+      "type": "model",
+      "source": "tools/assets/arcade_kit.py",
+      "output": "assets/models/shop_window.glb",
+      "triangles": 3018,
+      "ao": "assets/models/shop_window_ao.png"
+    },
+    {
+      "id": "skylight_cap",
+      "type": "model",
+      "source": "tools/assets/bazaar_kit.py",
+      "output": "assets/models/skylight_cap.glb",
+      "triangles": 14
+    },
+    {
+      "id": "sofa",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/sofa.glb",
+      "triangles": 126,
+      "ao": "assets/models/sofa_ao.png"
+    },
+    {
+      "id": "spray",
+      "type": "model",
+      "source": "tools/assets/garden_kit.py",
+      "output": "assets/models/spray.glb",
+      "triangles": 256
+    },
+    {
+      "id": "stage",
+      "type": "model",
+      "source": "tools/assets/concert_kit.py",
+      "output": "assets/models/stage.glb",
+      "triangles": 556,
+      "ao": "assets/models/stage_ao.png"
+    },
+    {
+      "id": "stall_copper",
+      "type": "model",
+      "source": "tools/assets/bazaar_kit.py",
+      "output": "assets/models/stall_copper.glb",
+      "triangles": 3178,
+      "ao": "assets/models/stall_copper_ao.png"
+    },
+    {
+      "id": "stall_fabric",
+      "type": "model",
+      "source": "tools/assets/bazaar_kit.py",
+      "output": "assets/models/stall_fabric.glb",
+      "triangles": 2074,
+      "ao": "assets/models/stall_fabric_ao.png"
+    },
+    {
+      "id": "stall_rugs",
+      "type": "model",
+      "source": "tools/assets/bazaar_kit.py",
+      "output": "assets/models/stall_rugs.glb",
+      "triangles": 284,
+      "ao": "assets/models/stall_rugs_ao.png"
+    },
+    {
+      "id": "stall_spices",
+      "type": "model",
+      "source": "tools/assets/bazaar_kit.py",
+      "output": "assets/models/stall_spices.glb",
+      "triangles": 3648,
+      "ao": "assets/models/stall_spices_ao.png"
+    },
+    {
+      "id": "stall_sweets",
+      "type": "model",
+      "source": "tools/assets/bazaar_kit.py",
+      "output": "assets/models/stall_sweets.glb",
+      "triangles": 1178,
+      "ao": "assets/models/stall_sweets_ao.png"
+    },
+    {
+      "id": "stew_bowl",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/stew_bowl.glb",
+      "triangles": 142
+    },
+    {
+      "id": "suitcase",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/suitcase.glb",
+      "triangles": 68
+    },
+    {
+      "id": "takht",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/takht.glb",
+      "triangles": 648,
+      "ao": "assets/models/takht_ao.png"
+    },
+    {
+      "id": "tar",
+      "type": "model",
+      "source": "tools/assets/concert_kit.py",
+      "output": "assets/models/tar.glb",
+      "triangles": 376
+    },
+    {
+      "id": "taxi",
+      "type": "model",
+      "source": "tools/assets/garden_kit.py",
+      "output": "assets/models/taxi.glb",
+      "triangles": 504,
+      "ao": "assets/models/taxi_ao.png"
+    },
+    {
+      "id": "taxi_body",
+      "type": "model",
+      "source": "tools/assets/garden_kit.py",
+      "output": "assets/models/taxi_body.glb",
+      "triangles": 184,
+      "ao": "assets/models/taxi_body_ao.png"
+    },
+    {
+      "id": "tea_tray",
+      "type": "model",
+      "source": "tools/assets/interior_kit.py",
+      "output": "assets/models/tea_tray.glb",
+      "triangles": 676
+    },
+    {
+      "id": "ticket_booth",
+      "type": "model",
+      "source": "tools/assets/concert_kit.py",
+      "output": "assets/models/ticket_booth.glb",
+      "triangles": 178,
+      "ao": "assets/models/ticket_booth_ao.png"
+    },
+    {
+      "id": "tombak",
+      "type": "model",
+      "source": "tools/assets/concert_kit.py",
+      "output": "assets/models/tombak.glb",
+      "triangles": 342
+    },
+    {
+      "id": "tree_1",
+      "type": "model",
+      "source": "tools/assets/garden_kit.py",
+      "output": "assets/models/tree_1.glb",
+      "triangles": 820
+    },
+    {
+      "id": "tree_2",
+      "type": "model",
+      "source": "tools/assets/garden_kit.py",
+      "output": "assets/models/tree_2.glb",
+      "triangles": 820
+    },
+    {
+      "id": "vault",
+      "type": "model",
+      "source": "tools/assets/bazaar_kit.py",
+      "output": "assets/models/vault.glb",
+      "triangles": 208
+    },
+    {
+      "id": "vault_skylight",
+      "type": "model",
+      "source": "tools/assets/bazaar_kit.py",
+      "output": "assets/models/vault_skylight.glb",
+      "triangles": 278
+    },
+    {
+      "id": "horse_moves",
+      "type": "moves",
+      "source": "tools/assets/carriage_kit.py",
+      "output": "assets/models/people/horse_moves.bin",
+      "bones": 12,
+      "clips": {
+        "walk": [
+          0,
+          36,
+          1.2
+        ]
+      }
+    },
+    {
+      "id": "people_moves",
+      "type": "moves",
+      "source": "tools/assets/people.py",
+      "output": "assets/models/people/moves.bin",
+      "bones": 17,
+      "clips": {
+        "idle": [
+          0,
+          180,
+          6.0
+        ],
+        "walk": [
+          181,
+          30,
+          1.0
+        ],
+        "jog": [
+          212,
+          22,
+          0.72
+        ],
+        "talk": [
+          235,
+          120,
+          4.0
+        ],
+        "wave": [
+          356,
+          48,
+          1.6
+        ],
+        "give": [
+          405,
+          72,
+          2.4
+        ],
+        "sit": [
+          478,
+          180,
+          6.0
+        ],
+        "sit_talk": [
+          659,
+          120,
+          4.0
+        ],
+        "sit_floor": [
+          780,
+          180,
+          6.0
+        ],
+        "santur": [
+          961,
+          72,
+          2.4
+        ],
+        "tar": [
+          1034,
+          72,
+          2.4
+        ],
+        "tombak": [
+          1107,
+          72,
+          2.4
+        ]
+      }
+    },
+    {
+      "id": "barista",
+      "type": "person",
+      "source": "tools/assets/people.py",
+      "output": "assets/models/people/barista.glb",
+      "triangles": 4542,
+      "moves": "people_moves"
+    },
+    {
+      "id": "elder",
+      "type": "person",
+      "source": "tools/assets/people.py",
+      "output": "assets/models/people/elder.glb",
+      "triangles": 5082,
+      "moves": "people_moves"
+    },
+    {
+      "id": "man_1",
+      "type": "person",
+      "source": "tools/assets/people.py",
+      "output": "assets/models/people/man_1.glb",
+      "triangles": 4072,
+      "moves": "people_moves"
+    },
+    {
+      "id": "man_2",
+      "type": "person",
+      "source": "tools/assets/people.py",
+      "output": "assets/models/people/man_2.glb",
+      "triangles": 4190,
+      "moves": "people_moves"
+    },
+    {
+      "id": "man_3",
+      "type": "person",
+      "source": "tools/assets/people.py",
+      "output": "assets/models/people/man_3.glb",
+      "triangles": 4152,
+      "moves": "people_moves"
+    },
+    {
+      "id": "musician",
+      "type": "person",
+      "source": "tools/assets/people.py",
+      "output": "assets/models/people/musician.glb",
+      "triangles": 5082,
+      "moves": "people_moves"
+    },
+    {
+      "id": "traveller",
+      "type": "person",
+      "source": "tools/assets/people.py",
+      "output": "assets/models/people/traveller.glb",
+      "triangles": 4782,
+      "moves": "people_moves"
+    },
+    {
+      "id": "vendor",
+      "type": "person",
+      "source": "tools/assets/people.py",
+      "output": "assets/models/people/vendor.glb",
+      "triangles": 4350,
+      "moves": "people_moves"
+    },
+    {
+      "id": "waitress",
+      "type": "person",
+      "source": "tools/assets/people.py",
+      "output": "assets/models/people/waitress.glb",
+      "triangles": 5032,
+      "moves": "people_moves"
+    },
+    {
+      "id": "woman_1",
+      "type": "person",
+      "source": "tools/assets/people.py",
+      "output": "assets/models/people/woman_1.glb",
+      "triangles": 4712,
+      "moves": "people_moves"
+    },
+    {
+      "id": "woman_2",
+      "type": "person",
+      "source": "tools/assets/people.py",
+      "output": "assets/models/people/woman_2.glb",
+      "triangles": 4712,
+      "moves": "people_moves"
+    },
+    {
+      "id": "woman_3",
+      "type": "person",
+      "source": "tools/assets/people.py",
+      "output": "assets/models/people/woman_3.glb",
+      "triangles": 4762,
+      "moves": "people_moves"
+    },
+    {
+      "id": "adobe",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/adobe"
+    },
+    {
+      "id": "asphalt",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/asphalt"
+    },
+    {
+      "id": "bark",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/bark"
+    },
+    {
+      "id": "brick",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/brick"
+    },
+    {
+      "id": "canvas",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/canvas"
+    },
+    {
+      "id": "earth",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/earth"
+    },
+    {
+      "id": "fabric",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/fabric"
+    },
+    {
+      "id": "flowers",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/flowers"
+    },
+    {
+      "id": "grass",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/grass"
+    },
+    {
+      "id": "leaves",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/leaves"
+    },
+    {
+      "id": "paving",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/paving"
+    },
+    {
+      "id": "plaster",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/plaster"
+    },
+    {
+      "id": "rug_cream",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/rug_cream"
+    },
+    {
+      "id": "rug_green",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/rug_green"
+    },
+    {
+      "id": "rug_navy",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/rug_navy"
+    },
+    {
+      "id": "rug_red",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/rug_red"
+    },
+    {
+      "id": "rug_turquoise",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/rug_turquoise"
+    },
+    {
+      "id": "shutter",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/shutter"
+    },
+    {
+      "id": "sky",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/sky"
+    },
+    {
+      "id": "stone",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/stone"
+    },
+    {
+      "id": "tile_cream",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/tile_cream"
+    },
+    {
+      "id": "tile_dome",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/tile_dome"
+    },
+    {
+      "id": "tile_star",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/tile_star"
+    },
+    {
+      "id": "tile_vine",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/tile_vine"
+    },
+    {
+      "id": "water",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/water"
+    },
+    {
+      "id": "wood",
+      "type": "texture",
+      "source": "tools/assets/textures.py",
+      "output": "assets/textures/wood"
+    }
+  ]
+}

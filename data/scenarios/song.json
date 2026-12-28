@@ -1,0 +1,338 @@
+{
+ "id": "song",
+ "title": "A love song",
+ "goal": "Learn a love song at the concert",
+ "place": "concert",
+ "icon": "note",
+ "speakers": {
+  "man": "Him",
+  "woman": "Her"
+ },
+ "voices": {
+  "man": "man",
+  "woman": "woman"
+ },
+ "goals": [
+  {
+   "id": "listen",
+   "english": "Listen to the love song"
+  },
+  {
+   "id": "match",
+   "english": "Match 4 lines to their meaning"
+  }
+ ],
+ "lines": [
+  {
+   "id": "s1",
+   "speaker": "man",
+   "colloquial": "امشب دلم آرومه",
+   "translit": "Emshab delam ārum-e",
+   "english": "Tonight my heart is calm",
+   "formal": "امشب دلم آرام است",
+   "audio_id": "song_s1",
+   "rate": "-22%",
+   "needs_review": true
+  },
+  {
+   "id": "s2",
+   "speaker": "man",
+   "colloquial": "ماه روی پشتِ بومه",
+   "translit": "Māh ru-ye posht-e bum-e",
+   "english": "The moon is above the rooftop",
+   "formal": "ماه روی پشتِ بام است",
+   "audio_id": "song_s2",
+   "rate": "-22%",
+   "needs_review": true
+  },
+  {
+   "id": "s3",
+   "speaker": "man",
+   "colloquial": "کوچه پر از عطرِ یاسه",
+   "translit": "Kuche por az atr-e yās-e",
+   "english": "The alley is full of the scent of jasmine",
+   "formal": "کوچه پر از عطرِ یاس است",
+   "audio_id": "song_s3",
+   "rate": "-22%",
+   "needs_review": true
+  },
+  {
+   "id": "s4",
+   "speaker": "man",
+   "colloquial": "قلبم پر از احساسه",
+   "translit": "Ghalbam por az ehsās-e",
+   "english": "My heart is full of feeling",
+   "formal": "قلبم پر از احساس است",
+   "audio_id": "song_s4",
+   "rate": "-22%",
+   "needs_review": true
+  },
+  {
+   "id": "s5",
+   "speaker": "woman",
+   "colloquial": "بیا کنارم بشین",
+   "translit": "Biyā kenāram beshin",
+   "english": "Come and sit beside me",
+   "formal": "بیا کنارم بنشین",
+   "audio_id": "song_s5",
+   "rate": "-22%",
+   "needs_review": true
+  },
+  {
+   "id": "s6",
+   "speaker": "woman",
+   "colloquial": "خنده‌ی ماه رو ببین",
+   "translit": "Khande-ye māh ro bebin",
+   "english": "See the moon's smile",
+   "formal": "خنده‌ی ماه را ببین",
+   "audio_id": "song_s6",
+   "rate": "-22%",
+   "needs_review": true
+  },
+  {
+   "id": "s7",
+   "speaker": "man",
+   "colloquial": "دوستت دارم، می‌دونی",
+   "translit": "Duset dāram, miduni",
+   "english": "I love you, you know",
+   "formal": "دوستت دارم، می‌دانی",
+   "audio_id": "song_s7",
+   "rate": "-22%",
+   "needs_review": true
+  },
+  {
+   "id": "s8",
+   "speaker": "man",
+   "colloquial": "کاش که پیشم بمونی",
+   "translit": "Kāsh ke pisham bemuni",
+   "english": "I wish you would stay with me",
+   "formal": "کاش که پیشم بمانی",
+   "audio_id": "song_s8",
+   "rate": "-22%",
+   "needs_review": true
+  },
+  {
+   "id": "s9",
+   "speaker": "woman",
+   "colloquial": "صدات مثلِ بارونه",
+   "translit": "Sedāt mesl-e bārun-e",
+   "english": "Your voice is like the rain",
+   "formal": "صدایت مثلِ باران است",
+   "audio_id": "song_s9",
+   "rate": "-22%",
+   "needs_review": true
+  },
+  {
+   "id": "s10",
+   "speaker": "woman",
+   "colloquial": "دلم برات می‌خونه",
+   "translit": "Delam barāt mikhune",
+   "english": "My heart sings for you",
+   "formal": "دلم برایت می‌خواند",
+   "audio_id": "song_s10",
+   "rate": "-22%",
+   "needs_review": true
+  },
+  {
+   "id": "s11",
+   "speaker": "woman",
+   "colloquial": "دستت که تو دستمه",
+   "translit": "Dastet ke tu dastam-e",
+   "english": "When your hand is in my hand",
+   "formal": "دستت که در دستم است",
+   "audio_id": "song_s11",
+   "rate": "-22%",
+   "needs_review": true
+  },
+  {
+   "id": "s12",
+   "speaker": "woman",
+   "colloquial": "دنیا مالِ خودمه",
+   "translit": "Donyā māl-e khodam-e",
+   "english": "The world is my own",
+   "formal": "دنیا مالِ خودم است",
+   "audio_id": "song_s12",
+   "rate": "-22%",
+   "needs_review": true
+  },
+  {
+   "id": "s13",
+   "speaker": "man",
+   "colloquial": "فردا اگه دور باشی",
+   "translit": "Fardā age dur bāshi",
+   "english": "If you are far away tomorrow",
+   "formal": "فردا اگر دور باشی",
+   "audio_id": "song_s13",
+   "rate": "-22%",
+   "needs_review": true
+  },
+  {
+   "id": "s14",
+   "speaker": "man",
+   "colloquial": "یادت تو قلبم می‌مونه",
+   "translit": "Yādet tu ghalbam mimune",
+   "english": "Your memory stays in my heart",
+   "formal": "یادت در قلبم می‌ماند",
+   "audio_id": "song_s14",
+   "rate": "-22%",
+   "needs_review": true
+  },
+  {
+   "id": "s15",
+   "speaker": "woman",
+   "colloquial": "هر جا که باشم، عشقت",
+   "translit": "Har jā ke bāsham, eshghet",
+   "english": "Wherever I am, your love",
+   "formal": "هر جا که باشم، عشقت",
+   "audio_id": "song_s15",
+   "rate": "-22%",
+   "needs_review": true
+  },
+  {
+   "id": "s16",
+   "speaker": "woman",
+   "colloquial": "راهِ خونه رو می‌دونه",
+   "translit": "Rāh-e khune ro midune",
+   "english": "It knows the way home",
+   "formal": "راهِ خانه را می‌داند",
+   "audio_id": "song_s16",
+   "rate": "-22%",
+   "needs_review": true
+  }
+ ],
+ "leave_at": [
+  0,
+  0,
+  -3.2
+ ],
+ "first": "sit",
+ "steps": {
+  "sit": {
+   "kind": "stage",
+   "player": {
+    "position": [
+     2.7,
+     0,
+     -4.18
+    ],
+    "yaw": 0,
+    "move": "sit"
+   },
+   "camera": {
+    "position": [
+     0.9,
+     2.45,
+     -13.2
+    ],
+    "look_at": [
+     0,
+     1.6,
+     -17.2
+    ]
+   },
+   "next": "hello"
+  },
+  "hello": {
+   "kind": "note",
+   "text": "\"Tonight my heart is calm\"\n\nTwo voices recite an original love poem over music. Follow along, then learn it line by line.",
+   "next": "song"
+  },
+  "song": {
+   "kind": "song",
+   "file": "audio/music/tonight_my_heart_is_calm.wav",
+   "order": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s5",
+    "s6",
+    "s7",
+    "s8"
+   ],
+   "first_line_at": 13.333,
+   "seconds_per_line": 6.667,
+   "goal": "listen",
+   "shots": [
+    {
+     "position": [
+      0.9,
+      2.45,
+      -13.2
+     ],
+     "look_at": [
+      0,
+      1.6,
+      -17.2
+     ]
+    },
+    {
+     "position": [
+      -4.6,
+      2.3,
+      -13.6
+     ],
+     "look_at": [
+      -1.2,
+      1.6,
+      -17.4
+     ]
+    },
+    {
+     "position": [
+      0.5,
+      1.75,
+      -6.3
+     ],
+     "look_at": [
+      2.2,
+      1.0,
+      -4.2
+     ]
+    },
+    {
+     "position": [
+      3.6,
+      2.6,
+      -13.4
+     ],
+     "look_at": [
+      0.6,
+      1.6,
+      -17.4
+     ]
+    }
+   ],
+   "next": "learn"
+  },
+  "learn": {
+   "kind": "song_lines",
+   "next": "quiz"
+  },
+  "quiz": {
+   "kind": "song_quiz",
+   "questions": 4,
+   "goal": "match",
+   "next": "end"
+  },
+  "end": {
+   "kind": "end"
+  }
+ }
+}

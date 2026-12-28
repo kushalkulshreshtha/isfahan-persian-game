@@ -1,0 +1,190 @@
+{
+ "id": "concert",
+ "title": "A night of music",
+ "goal": "Chat with your neighbour at the concert",
+ "place": "concert",
+ "icon": "note",
+ "speakers": {
+  "neighbour": "Neighbour",
+  "player": "You"
+ },
+ "voices": {
+  "neighbour": "woman"
+ },
+ "goals": [
+  {
+   "id": "love",
+   "english": "Say you love Iranian music"
+  },
+  {
+   "id": "ask",
+   "english": "Ask about an instrument"
+  }
+ ],
+ "lines": [
+  {
+   "id": "n1",
+   "speaker": "neighbour",
+   "colloquial": "اولین باره که میای؟",
+   "translit": "Avvalin bāre ke miyāy?",
+   "english": "Is this your first time coming?",
+   "formal": "آیا اولین بار است که می‌آیید؟",
+   "audio_id": "concert_n1",
+   "needs_review": true
+  },
+  {
+   "id": "p2",
+   "speaker": "player",
+   "colloquial": "آره، خیلی موسیقی ایرانی دوست دارم.",
+   "translit": "Āre, kheyli musighi-ye Irāni dust dāram.",
+   "english": "Yes, I really love Iranian music.",
+   "formal": "بله، موسیقی ایرانی را خیلی دوست دارم.",
+   "audio_id": "concert_p2",
+   "needs_review": true
+  },
+  {
+   "id": "n3",
+   "speaker": "neighbour",
+   "colloquial": "کدوم خواننده رو دوست داری؟",
+   "translit": "Kodum khānande ro dust dāri?",
+   "english": "Which singer do you like?",
+   "formal": "کدام خواننده را دوست دارید؟",
+   "audio_id": "concert_n3",
+   "needs_review": true
+  },
+  {
+   "id": "p4",
+   "speaker": "player",
+   "colloquial": "اسم این ساز چیه؟",
+   "translit": "Esm-e in sāz chie?",
+   "english": "What's this instrument called?",
+   "formal": "اسم این ساز چیست؟",
+   "audio_id": "concert_p4",
+   "needs_review": true
+  },
+  {
+   "id": "n5",
+   "speaker": "neighbour",
+   "colloquial": "این سنتوره.",
+   "translit": "In santur-e.",
+   "english": "That's a santur.",
+   "formal": "این سنتور است.",
+   "audio_id": "concert_n5",
+   "needs_review": true
+  }
+ ],
+ "leave_at": [
+  0,
+  0,
+  -3.2
+ ],
+ "first": "sit",
+ "steps": {
+  "sit": {
+   "kind": "stage",
+   "player": {
+    "position": [
+     2.7,
+     0,
+     -4.18
+    ],
+    "yaw": 0,
+    "move": "sit"
+   },
+   "camera": {
+    "position": [
+     0.5,
+     1.75,
+     -6.3
+    ],
+    "look_at": [
+     2.2,
+     1.0,
+     -4.2
+    ]
+   },
+   "next": "first"
+  },
+  "first": {
+   "kind": "say",
+   "line": "n1",
+   "next": "love"
+  },
+  "love": {
+   "kind": "choose",
+   "right": [
+    {
+     "line": "p2",
+     "next": "singer",
+     "goal": "love"
+    }
+   ]
+  },
+  "singer": {
+   "kind": "say",
+   "line": "n3",
+   "next": "casual"
+  },
+  "casual": {
+   "kind": "note",
+   "text": "Your neighbour switched to the casual 'you' (dāri instead of dārin). Iranians do this as conversations get friendly.",
+   "next": "open"
+  },
+  "open": {
+   "kind": "act",
+   "options": [
+    {
+     "id": "song",
+     "english": "I'll show them a song on my phone"
+    },
+    {
+     "id": "instrument",
+     "english": "Ask about the instrument instead"
+    }
+   ],
+   "next": "look",
+   "next_by_act": {
+    "song": "listen"
+   }
+  },
+  "listen": {
+   "kind": "note",
+   "text": "You find a song on your phone and share an earphone. Your neighbour smiles and nods along. Then the musicians on stage begin again.",
+   "next": "look"
+  },
+  "look": {
+   "kind": "stage",
+   "camera": {
+    "position": [
+     0.9,
+     2.45,
+     -14.4
+    ],
+    "look_at": [
+     0.0,
+     1.6,
+     -17.2
+    ]
+   },
+   "next": "ask"
+  },
+  "ask": {
+   "kind": "choose",
+   "right": [
+    {
+     "line": "p4",
+     "next": "answer",
+     "goal": "ask"
+    }
+   ]
+  },
+  "answer": {
+   "kind": "say",
+   "line": "n5",
+   "next": "end"
+  },
+  "end": {
+   "kind": "end"
+  }
+ }
+}

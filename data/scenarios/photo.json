@@ -1,0 +1,67 @@
+{
+ "id": "photo",
+ "title": "A photo to remember",
+ "goal": "Ask someone to take your photo at a landmark",
+ "place": "square",
+ "icon": "camera",
+ "speakers": {
+  "photographer": "Passer-by",
+  "player": "You"
+ },
+ "voices": {
+  "photographer": "man"
+ },
+ "goals": [
+  {
+   "id": "ask",
+   "english": "Ask politely for a photo"
+  }
+ ],
+ "lines": [
+  {
+   "id": "p1",
+   "speaker": "player",
+   "colloquial": "ببخشید، می‌شه یه عکس از من بگیرین؟",
+   "translit": "Bebakhshid, mishe ye aks az man begirin?",
+   "english": "Excuse me, could you take a photo of me?",
+   "formal": "ببخشید، ممکن است یک عکس از من بگیرید؟",
+   "audio_id": "photo_p1",
+   "needs_review": true
+  },
+  {
+   "id": "n2",
+   "speaker": "photographer",
+   "colloquial": "حتماً!",
+   "translit": "Hatman!",
+   "english": "Sure!",
+   "formal": "حتماً!",
+   "audio_id": "photo_n2",
+   "needs_review": true
+  }
+ ],
+ "first": "ask",
+ "steps": {
+  "ask": {
+   "kind": "choose",
+   "right": [
+    {
+     "line": "p1",
+     "next": "sure",
+     "goal": "ask"
+    }
+   ]
+  },
+  "sure": {
+   "kind": "say",
+   "line": "n2",
+   "next": "photo"
+  },
+  "photo": {
+   "kind": "photo",
+   "next": "end"
+  },
+  "end": {
+   "kind": "end"
+  }
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "id": "carriage",
+ "title": "Around the square",
+ "goal": "Take a carriage ride past the four landmarks",
+ "place": "square",
+ "icon": "wheel",
+ "speakers": {
+  "driver": "Driver",
+  "player": "You"
+ },
+ "voices": {
+  "driver": "man"
+ },
+ "goals": [
+  {
+   "id": "price",
+   "english": "Ask the price"
+  },
+  {
+   "id": "pay",
+   "english": "Pay"
+  },
+  {
+   "id": "ride",
+   "english": "Enjoy the ride"
+  }
+ ],
+ "lines": [
+  {
+   "id": "p1",
+   "speaker": "player",
+   "colloquial": "چنده؟",
+   "translit": "Chande?",
+   "english": "How much?",
+   "formal": "چند است؟",
+   "audio_id": "carriage_p1",
+   "needs_review": true
+  }
+ ],
+ "first": "ask",
+ "steps": {
+  "ask": {
+   "kind": "choose",
+   "right": [
+    {
+     "line": "p1",
+     "next": "price",
+     "goal": "price"
+    }
+   ]
+  },
+  "price": {
+   "kind": "price",
+   "price": "carriage",
+   "next": "pay"
+  },
+  "pay": {
+   "kind": "pay",
+   "goal": "pay",
+   "next": "ride"
+  },
+  "ride": {
+   "kind": "ride",
+   "goal": "ride",
+   "next": "end"
+  },
+  "end": {
+   "kind": "end"
+  }
+ },
+ "ride": [
+  {
+   "at": [
+    0,
+    -125.5
+   ],
+   "landmark": [
+    0,
+    -140
+   ],
+   "title": "Qeysarieh Gate",
+   "text": "The grand entrance to the bazaar, at the north end of the square. It dates from the time of Shah Abbas the First, and leads into about two kilometres of covered market."
+  },
+  {
+   "at": [
+    18.2,
+    32.5
+   ],
+   "landmark": [
+    40,
+    32.5
+   ],
+   "title": "Sheikh Lotfollah Mosque",
+   "text": "Built in the early 1600s for the royal court. It has no minarets, and the cream tiles of its dome seem to change colour through the day."
+  },
+  {
+   "at": [
+    0,
+    125.5
+   ],
+   "landmark": [
+    0,
+    140
+   ],
+   "title": "Shah Mosque",
+   "text": "Begun in 1611 under Shah Abbas the First, and also called the Imam Mosque. Its great dome is really two shells, one inside the other, covered in coloured tiles."
+  },
+  {
+   "at": [
+    -18.2,
+    35
+   ],
+   "landmark": [
+    -40,
+    35
+   ],
+   "title": "Ali Qapu Palace",
+   "text": "The gateway to the royal palaces behind it. From its high columned porch, the Shah could watch polo and horse races in the square below."
+  }
+ ]
+}

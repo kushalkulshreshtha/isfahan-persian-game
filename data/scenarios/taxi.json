@@ -1,0 +1,164 @@
+{
+ "id": "taxi",
+ "title": "Across the city",
+ "goal": "Take a taxi to the fire temple",
+ "place": "square",
+ "icon": "taxi",
+ "speakers": {
+  "driver": "Driver",
+  "player": "You"
+ },
+ "voices": {
+  "driver": "man"
+ },
+ "goals": [
+  {
+   "id": "where",
+   "english": "Say where you want to go"
+  },
+  {
+   "id": "fare",
+   "english": "Ask the fare"
+  },
+  {
+   "id": "pay",
+   "english": "Pay"
+  },
+  {
+   "id": "ride",
+   "english": "Arrive"
+  }
+ ],
+ "lines": [
+  {
+   "id": "p1",
+   "speaker": "player",
+   "colloquial": "سلام، آتشگاه می‌رین؟",
+   "translit": "Salām, Ātashgāh mirin?",
+   "english": "Hi, do you go to the Atashgah?",
+   "formal": "سلام، به آتشگاه می‌روید؟",
+   "audio_id": "taxi_p1",
+   "needs_review": true,
+   "pattern": {
+    "colloquial": "سلام، {place} می‌رین؟",
+    "translit": "Salām, {place} mirin?",
+    "english": "Hi, do you go to {place}?",
+    "formal": "سلام، به {place} می‌روید؟"
+   }
+  },
+  {
+   "id": "d2",
+   "speaker": "driver",
+   "colloquial": "بله، بفرمایین.",
+   "translit": "Bale, befarmāyin.",
+   "english": "Yes, hop in.",
+   "formal": "بله، بفرمایید.",
+   "audio_id": "taxi_d2",
+   "needs_review": true
+  },
+  {
+   "id": "p3",
+   "speaker": "player",
+   "colloquial": "چقدر می‌شه؟",
+   "translit": "Cheghadr mishe?",
+   "english": "How much will it be?",
+   "formal": "چقدر می‌شود؟",
+   "audio_id": "taxi_p3",
+   "needs_review": true
+  },
+  {
+   "id": "p5",
+   "speaker": "player",
+   "colloquial": "همین‌جا نگه دارین لطفاً.",
+   "translit": "Hamin-jā negah dārin lotfan.",
+   "english": "Stop right here, please.",
+   "formal": "همین‌جا نگه دارید لطفاً.",
+   "audio_id": "taxi_p5",
+   "needs_review": true
+  }
+ ],
+ "menu": [
+  {
+   "id": "atashgah",
+   "kind": "place",
+   "persian": "آتشگاه",
+   "translit": "Ātashgāh",
+   "english": "the Atashgah",
+   "audio_id": "place_atashgah",
+   "needs_review": true,
+   "price": "taxi_atashgah",
+   "zone": "atashgah",
+   "spawn": "default",
+   "view": "hill",
+   "order": {
+    "persian": "آتشگاه",
+    "translit": "Ātashgāh",
+    "english": "the Atashgah"
+   }
+  },
+  {
+   "id": "square",
+   "kind": "place",
+   "persian": "میدان نقش جهان",
+   "translit": "Meydān-e Naghsh-e Jahān",
+   "english": "Naqsh-e Jahan Square",
+   "audio_id": "place_square",
+   "needs_review": true,
+   "price": "taxi_square",
+   "zone": "square",
+   "spawn": "from_taxi",
+   "view": "shah_mosque",
+   "order": {
+    "persian": "میدان نقش جهان",
+    "translit": "Meydān-e Naghsh-e Jahān",
+    "english": "Naqsh-e Jahan Square"
+   }
+  }
+ ],
+ "first": "where",
+ "steps": {
+  "where": {
+   "kind": "order",
+   "line": "p1",
+   "pick": [
+    "place"
+   ],
+   "title": "talk.pick_place",
+   "goal": "where",
+   "next": "yes"
+  },
+  "yes": {
+   "kind": "say",
+   "line": "d2",
+   "next": "fare"
+  },
+  "fare": {
+   "kind": "choose",
+   "right": [
+    {
+     "line": "p3",
+     "next": "price",
+     "goal": "fare"
+    }
+   ]
+  },
+  "price": {
+   "kind": "price",
+   "next": "pay"
+  },
+  "pay": {
+   "kind": "pay",
+   "goal": "pay",
+   "next": "ride"
+  },
+  "ride": {
+   "kind": "taxi",
+   "line": "p5",
+   "goal": "ride",
+   "next": "end"
+  },
+  "end": {
+   "kind": "end"
+  }
+ }
+}

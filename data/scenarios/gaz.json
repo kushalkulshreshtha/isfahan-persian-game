@@ -1,0 +1,112 @@
+{
+ "id": "gaz",
+ "title": "Sweets from Isfahan",
+ "goal": "Taste some gaz and buy a box",
+ "place": "gaz",
+ "icon": "box",
+ "speakers": {
+  "shopkeeper": "Shopkeeper",
+  "player": "You"
+ },
+ "voices": {
+  "shopkeeper": "man"
+ },
+ "goals": [
+  {
+   "id": "taste",
+   "english": "Ask to taste it"
+  },
+  {
+   "id": "buy",
+   "english": "Ask for a box"
+  },
+  {
+   "id": "pay",
+   "english": "Pay"
+  }
+ ],
+ "lines": [
+  {
+   "id": "p1",
+   "speaker": "player",
+   "colloquial": "می‌تونم مزه کنم؟",
+   "translit": "Mitunam maze konam?",
+   "english": "Can I taste it?",
+   "formal": "می‌توانم مزه کنم؟",
+   "audio_id": "gaz_p1",
+   "needs_review": true
+  },
+  {
+   "id": "s2",
+   "speaker": "shopkeeper",
+   "colloquial": "بفرمایین، نوش جون.",
+   "translit": "Befarmāyin, nush-e jun.",
+   "english": "Go ahead, enjoy.",
+   "formal": "بفرمایید، نوش جان.",
+   "audio_id": "gaz_s2",
+   "needs_review": true
+  },
+  {
+   "id": "p3",
+   "speaker": "player",
+   "colloquial": "یه جعبه گز لطفاً.",
+   "translit": "Ye ja'be gaz lotfan.",
+   "english": "A box of gaz, please.",
+   "formal": "یک جعبه گز لطفاً.",
+   "audio_id": "gaz_p3",
+   "needs_review": true
+  }
+ ],
+ "first": "hello",
+ "steps": {
+  "hello": {
+   "kind": "note",
+   "text": "Gaz is the famous nougat of Isfahan, made with pistachios. Ask to try some first.",
+   "next": "taste"
+  },
+  "taste": {
+   "kind": "choose",
+   "right": [
+    {
+     "line": "p1",
+     "next": "go",
+     "goal": "taste"
+    }
+   ]
+  },
+  "go": {
+   "kind": "say",
+   "line": "s2",
+   "next": "yum",
+   "move": "give"
+  },
+  "yum": {
+   "kind": "note",
+   "text": "It is soft, sweet and full of pistachios. You decide to buy a box.",
+   "next": "box"
+  },
+  "box": {
+   "kind": "choose",
+   "right": [
+    {
+     "line": "p3",
+     "next": "price",
+     "goal": "buy"
+    }
+   ]
+  },
+  "price": {
+   "kind": "price",
+   "price": "gaz",
+   "next": "pay"
+  },
+  "pay": {
+   "kind": "pay",
+   "goal": "pay",
+   "next": "end"
+  },
+  "end": {
+   "kind": "end"
+  }
+ }
+}

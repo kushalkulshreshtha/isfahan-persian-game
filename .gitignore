@@ -1,0 +1,7 @@
+.godot/
+builds/*
+!builds/.gdignore
+.DS_Store
+__pycache__/
+*.keystore
+.env

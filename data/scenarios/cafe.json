@@ -1,0 +1,321 @@
+{
+ "id": "cafe",
+ "title": "Coffee at Yas",
+ "goal": "Order something, then ask for the Wi-Fi",
+ "place": "cafe",
+ "icon": "cup",
+ "speakers": {
+  "barista": "Barista",
+  "player": "You"
+ },
+ "voices": {
+  "barista": "man"
+ },
+ "leave_at": [
+  2.2,
+  0,
+  1.4
+ ],
+ "goals": [
+  {
+   "id": "order",
+   "english": "Order from the menu"
+  },
+  {
+   "id": "here",
+   "english": "Say you are staying"
+  },
+  {
+   "id": "wifi",
+   "english": "Ask for the Wi-Fi password"
+  }
+ ],
+ "lines": [
+  {
+   "id": "b1",
+   "speaker": "barista",
+   "colloquial": "سلام، چی میل دارین؟",
+   "translit": "Salām, chi meyl dārin?",
+   "english": "Hi, what would you like?",
+   "formal": "سلام، چه میل دارید؟",
+   "audio_id": "cafe_b1",
+   "needs_review": true
+  },
+  {
+   "id": "p2",
+   "speaker": "player",
+   "colloquial": "یه قهوه ترک لطفاً.",
+   "translit": "Ye ghahve tork lotfan.",
+   "english": "A Turkish coffee, please.",
+   "formal": "یک قهوه‌ی ترک لطفاً.",
+   "audio_id": "cafe_p2",
+   "needs_review": true,
+   "pattern": {
+    "colloquial": "یه {item} لطفاً.",
+    "translit": "Ye {item} lotfan.",
+    "english": "{item}, please.",
+    "formal": "یک {item} لطفاً."
+   }
+  },
+  {
+   "id": "b3",
+   "speaker": "barista",
+   "colloquial": "با شکر یا بی‌شکر؟",
+   "translit": "Bā shekar yā bi-shekar?",
+   "english": "With or without sugar?",
+   "formal": "با شکر یا بدون شکر؟",
+   "audio_id": "cafe_b3",
+   "needs_review": true
+  },
+  {
+   "id": "p4",
+   "speaker": "player",
+   "colloquial": "کم‌شیرین لطفاً.",
+   "translit": "Kam-shirin lotfan.",
+   "english": "Lightly sweet, please.",
+   "formal": "کم‌شیرین لطفاً.",
+   "audio_id": "cafe_p4",
+   "needs_review": true
+  },
+  {
+   "id": "b5",
+   "speaker": "barista",
+   "colloquial": "اینجا میل می‌کنین یا می‌برین؟",
+   "translit": "Injā meyl mikonin yā mibarin?",
+   "english": "For here or to take away?",
+   "formal": "اینجا میل می‌کنید یا می‌برید؟",
+   "audio_id": "cafe_b5",
+   "needs_review": true
+  },
+  {
+   "id": "p6",
+   "speaker": "player",
+   "colloquial": "اینجا.",
+   "translit": "Injā.",
+   "english": "For here.",
+   "formal": "اینجا.",
+   "audio_id": "cafe_p6",
+   "needs_review": true
+  },
+  {
+   "id": "b7",
+   "speaker": "barista",
+   "colloquial": "بفرمایین بشینین، میارم خدمتتون.",
+   "translit": "Befarmāyin beshinin, miyāram khedmatetun.",
+   "english": "Please sit, I'll bring it over.",
+   "formal": "بفرمایید بنشینید، خدمتتان می‌آورم.",
+   "audio_id": "cafe_b7",
+   "needs_review": true
+  },
+  {
+   "id": "p8",
+   "speaker": "player",
+   "colloquial": "وای‌فای دارین؟ رمزش چیه؟",
+   "translit": "Wāy-fāy dārin? Ramzesh chie?",
+   "english": "Do you have Wi-Fi? What's the password?",
+   "formal": "وای‌فای دارید؟ رمزش چیست؟",
+   "audio_id": "cafe_p8",
+   "needs_review": true
+  }
+ ],
+ "menu": [
+  {
+   "id": "turk",
+   "kind": "item",
+   "persian": "قهوه ترک",
+   "translit": "Ghahve tork",
+   "english": "Turkish coffee",
+   "price": "cafe_turk",
+   "prop": "coffee_cup",
+   "audio_id": "menu_turk",
+   "needs_review": true,
+   "order": {
+    "persian": "قهوه ترک",
+    "translit": "ghahve tork",
+    "english": "A Turkish coffee",
+    "formal": "قهوه‌ی ترک"
+   }
+  },
+  {
+   "id": "espresso",
+   "kind": "item",
+   "persian": "اسپرسو",
+   "translit": "Espresso",
+   "english": "Espresso",
+   "price": "cafe_espresso",
+   "prop": "coffee_cup",
+   "audio_id": "menu_espresso",
+   "needs_review": true,
+   "order": {
+    "persian": "اسپرسو",
+    "translit": "espresso",
+    "english": "An espresso"
+   }
+  },
+  {
+   "id": "cappuccino",
+   "kind": "item",
+   "persian": "کاپوچینو",
+   "translit": "Kāpuchino",
+   "english": "Cappuccino",
+   "price": "cafe_cappuccino",
+   "prop": "coffee_cup",
+   "audio_id": "menu_cappuccino",
+   "needs_review": true,
+   "order": {
+    "persian": "کاپوچینو",
+    "translit": "kāpuchino",
+    "english": "A cappuccino"
+   }
+  },
+  {
+   "id": "tea",
+   "kind": "item",
+   "persian": "چای",
+   "translit": "Chāy",
+   "english": "Tea",
+   "price": "cafe_tea",
+   "prop": "tea_tray",
+   "audio_id": "menu_chay",
+   "needs_review": true,
+   "order": {
+    "persian": "چای",
+    "translit": "chāy",
+    "english": "A tea"
+   }
+  },
+  {
+   "id": "cake",
+   "kind": "item",
+   "persian": "کیک",
+   "translit": "Keyk",
+   "english": "Cake",
+   "price": "cafe_cake",
+   "prop": "coffee_cup",
+   "audio_id": "menu_cake",
+   "needs_review": true,
+   "order": {
+    "persian": "کیک",
+    "translit": "keyk",
+    "english": "A piece of cake"
+   }
+  }
+ ],
+ "first": "hello",
+ "steps": {
+  "hello": {
+   "kind": "say",
+   "line": "b1",
+   "next": "read"
+  },
+  "read": {
+   "kind": "menu",
+   "next": "order"
+  },
+  "order": {
+   "kind": "order",
+   "line": "p2",
+   "pick": [
+    "item"
+   ],
+   "title": "talk.pick_one",
+   "goal": "order",
+   "next": "sugar",
+   "next_by_item": {
+    "cake": "where"
+   }
+  },
+  "sugar": {
+   "kind": "say",
+   "line": "b3",
+   "next": "sweet"
+  },
+  "sweet": {
+   "kind": "choose",
+   "right": [
+    {
+     "line": "p4",
+     "next": "where"
+    }
+   ]
+  },
+  "where": {
+   "kind": "say",
+   "line": "b5",
+   "next": "stay"
+  },
+  "stay": {
+   "kind": "choose",
+   "right": [
+    {
+     "line": "p6",
+     "next": "sit",
+     "goal": "here"
+    }
+   ]
+  },
+  "sit": {
+   "kind": "say",
+   "line": "b7",
+   "next": "table"
+  },
+  "table": {
+   "kind": "stage",
+   "player": {
+    "position": [
+     3.55,
+     0,
+     2.2
+    ],
+    "yaw": -90,
+    "move": "sit"
+   },
+   "npc": {
+    "position": [
+     4.45,
+     0,
+     3.25
+    ],
+    "yaw": 41,
+    "move": "give"
+   },
+   "camera": {
+    "position": [
+     1.75,
+     1.6,
+     0.35
+    ],
+    "look_at": [
+     4.0,
+     1.0,
+     2.45
+    ]
+   },
+   "serve_at": [
+    4.05,
+    0.75,
+    2.15
+   ],
+   "caption": "You sit down, and your order arrives.",
+   "next": "wifi"
+  },
+  "wifi": {
+   "kind": "choose",
+   "right": [
+    {
+     "line": "p8",
+     "next": "card",
+     "goal": "wifi"
+    }
+   ]
+  },
+  "card": {
+   "kind": "note",
+   "text": "The barista smiles and points to a small card on the table. The password is on it.",
+   "next": "end"
+  },
+  "end": {
+   "kind": "end"
+  }
+ }
+}

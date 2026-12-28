@@ -1,0 +1,151 @@
+{
+ "id": "shake",
+ "title": "A pistachio shake",
+ "goal": "Order a pistachio shake",
+ "place": "shake_cart",
+ "icon": "shake",
+ "speakers": {
+  "vendor": "Vendor",
+  "player": "You"
+ },
+ "voices": {
+  "vendor": "man"
+ },
+ "goals": [
+  {
+   "id": "order",
+   "english": "Order a shake"
+  },
+  {
+   "id": "size",
+   "english": "Choose a size and ask the price"
+  },
+  {
+   "id": "pay",
+   "english": "Pay"
+  }
+ ],
+ "lines": [
+  {
+   "id": "p1",
+   "speaker": "player",
+   "colloquial": "سلام، یه شیک پسته لطفاً.",
+   "translit": "Salām, ye shik-e peste lotfan.",
+   "english": "Hi, a pistachio shake, please.",
+   "formal": "سلام، یک شیک پسته لطفاً.",
+   "audio_id": "shake_p1",
+   "needs_review": true
+  },
+  {
+   "id": "v2",
+   "speaker": "vendor",
+   "colloquial": "کوچیک یا بزرگ؟",
+   "translit": "Kuchik yā bozorg?",
+   "english": "Small or large?",
+   "formal": "کوچک یا بزرگ؟",
+   "audio_id": "shake_v2",
+   "needs_review": true
+  },
+  {
+   "id": "p3",
+   "speaker": "player",
+   "colloquial": "بزرگ. چنده؟",
+   "translit": "Bozorg. Chande?",
+   "english": "Large. How much is it?",
+   "formal": "بزرگ. چند است؟",
+   "audio_id": "shake_p3",
+   "needs_review": true
+  },
+  {
+   "id": "p5",
+   "speaker": "player",
+   "colloquial": "کارت‌خوان دارین؟",
+   "translit": "Kārt-khān dārin?",
+   "english": "Do you have a card reader?",
+   "formal": "کارت‌خوان دارید؟",
+   "audio_id": "shake_p5",
+   "needs_review": true
+  },
+  {
+   "id": "v6",
+   "speaker": "vendor",
+   "colloquial": "آره، بفرمایین.",
+   "translit": "Āre, befarmāyin.",
+   "english": "Yes, go ahead.",
+   "formal": "بله، بفرمایید.",
+   "audio_id": "shake_v6",
+   "needs_review": true
+  },
+  {
+   "id": "v7",
+   "speaker": "vendor",
+   "colloquial": "نوش جون!",
+   "translit": "Nush-e jun!",
+   "english": "Enjoy!",
+   "formal": "نوش جان!",
+   "audio_id": "shake_v7",
+   "needs_review": true
+  }
+ ],
+ "first": "hello",
+ "steps": {
+  "hello": {
+   "kind": "choose",
+   "right": [
+    {
+     "line": "p1",
+     "next": "size",
+     "goal": "order"
+    }
+   ]
+  },
+  "size": {
+   "kind": "say",
+   "line": "v2",
+   "next": "big"
+  },
+  "big": {
+   "kind": "choose",
+   "right": [
+    {
+     "line": "p3",
+     "next": "price",
+     "goal": "size"
+    }
+   ]
+  },
+  "price": {
+   "kind": "price",
+   "price": "shake",
+   "next": "card"
+  },
+  "card": {
+   "kind": "choose",
+   "right": [
+    {
+     "line": "p5",
+     "next": "yes"
+    }
+   ]
+  },
+  "yes": {
+   "kind": "say",
+   "line": "v6",
+   "next": "pay"
+  },
+  "pay": {
+   "kind": "pay",
+   "goal": "pay",
+   "next": "enjoy"
+  },
+  "enjoy": {
+   "kind": "say",
+   "line": "v7",
+   "next": "end",
+   "move": "give"
+  },
+  "end": {
+   "kind": "end"
+  }
+ }
+}

@@ -1,0 +1,33 @@
+name: Persian correction
+description: A line that sounds wrong or unnatural
+title: "Persian: "
+body:
+  - type: textarea
+    id: line
+    attributes:
+      label: Which line?
+      description: Copy the Persian, or say where in the game you saw it.
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: What would you say instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options:
+        - The words
+        - The pronunciation written in Latin letters
+        - The English translation
+        - The formal version
+        - The recording
+        - The spelling
+  - type: input
+    id: speaker
+    attributes:
+      label: How well do you know Persian?
+      description: For example, first language, fluent or learning.

@@ -1,0 +1,107 @@
+{
+ "sorry": {
+  "id": "sorry",
+  "colloquial": "ببخشید؟",
+  "translit": "Bebakhshid?",
+  "english": "Sorry?",
+  "formal": "ببخشید؟",
+  "audio_id": "{speaker}_sorry",
+  "needs_review": true
+ },
+ "price": {
+  "colloquial": "{n} هزار تومن",
+  "translit": "{n} hezār toman",
+  "english": "{n} thousand toman",
+  "formal": "{n} هزار تومان",
+  "needs_review": true
+ },
+ "numbers": {
+  "1": {
+   "persian": "یک",
+   "translit": "yek"
+  },
+  "11": {
+   "persian": "یازده",
+   "translit": "yāzdah"
+  },
+  "2": {
+   "persian": "دو",
+   "translit": "do"
+  },
+  "12": {
+   "persian": "دوازده",
+   "translit": "davāzdah"
+  },
+  "3": {
+   "persian": "سه",
+   "translit": "se"
+  },
+  "13": {
+   "persian": "سیزده",
+   "translit": "sizdah"
+  },
+  "4": {
+   "persian": "چهار",
+   "translit": "chahār"
+  },
+  "14": {
+   "persian": "چهارده",
+   "translit": "chahārdah"
+  },
+  "5": {
+   "persian": "پنج",
+   "translit": "panj"
+  },
+  "15": {
+   "persian": "پانزده",
+   "translit": "punzdah"
+  },
+  "6": {
+   "persian": "شش",
+   "translit": "shish"
+  },
+  "16": {
+   "persian": "شانزده",
+   "translit": "shunzdah"
+  },
+  "7": {
+   "persian": "هفت",
+   "translit": "haft"
+  },
+  "17": {
+   "persian": "هفده",
+   "translit": "hivdah"
+  },
+  "8": {
+   "persian": "هشت",
+   "translit": "hasht"
+  },
+  "18": {
+   "persian": "هجده",
+   "translit": "hijdah"
+  },
+  "9": {
+   "persian": "نه",
+   "translit": "noh"
+  },
+  "19": {
+   "persian": "نوزده",
+   "translit": "nuzdah"
+  },
+  "10": {
+   "persian": "ده",
+   "translit": "dah"
+  },
+  "20": {
+   "persian": "بیست",
+   "translit": "bist"
+  }
+ },
+ "price_million": {
+  "colloquial": "{n} میلیون تومن",
+  "translit": "{n} milyun toman",
+  "english": "{n} million toman",
+  "formal": "{n} میلیون تومان",
+  "needs_review": true
+ }
+}

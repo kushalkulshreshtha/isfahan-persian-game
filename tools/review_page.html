@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Persian line check</title>
+<meta name="claude:search" content="A review page for a Persian learning game set in Isfahan. Persian speakers play a recording of each numbered line, read the spoken and formal Persian, pronunciation and English, mark what sounds wrong, and copy their notes to paste as a reply. White page with a turquoise header and a picture from the game.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a22);--ink:light-dark(#15283a,#e8f1f2);--soft:light-dark(#50626e,#a3b7be);--field:#08747c;--tint:light-dark(#e2f3f2,#143039);--red:light-dark(#b3203a,#ff8d9d);--line:light-dark(#cfe0e1,#27424c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Vazirmatn,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--field);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+header>div{padding:clamp(24px,4vw,56px) max(5vw,16px)}header img{width:100%;height:100%;max-height:440px;object-fit:cover;display:block}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 14px;font-weight:800;text-wrap:balance}header p{margin:0 0 12px;max-width:52ch}
+main{max-width:1000px;margin:auto;padding:24px 16px 120px}
+h2{font-size:25px;line-height:1.2;margin:44px 0 6px}
+nav{display:flex;gap:8px;flex-wrap:wrap}
+button{font:600 16px Vazirmatn,system-ui,sans-serif;min-height:44px;border:0;border-radius:10px;padding:6px 14px;background:var(--tint);color:var(--ink);cursor:pointer}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+button[aria-pressed=true]{background:var(--field);color:#fff}
+article{display:grid;grid-template-columns:40px 52px minmax(0,1fr) auto;gap:4px 12px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line)}
+article>b{padding-top:9px;color:var(--soft);font-weight:600}
+.fa{font-size:25px;line-height:1.6;font-weight:600;direction:rtl;text-align:right;margin:0}
+.t p{margin:0}.t small{font-size:14px;color:var(--soft)}
+.t span{white-space:nowrap;color:var(--red);font-weight:600;font-size:14px}
+.play{width:48px;padding:0}.play svg{display:block;margin:auto}
+textarea{grid-column:3/-1;width:100%;font:16px/1.5 Vazirmatn,system-ui,sans-serif;padding:10px;border:2px solid var(--red);border-radius:10px;background:var(--bg);color:var(--ink);min-height:70px}
+footer{position:fixed;inset:auto 0 0;background:var(--field);color:#fff;padding:10px max(5vw,16px);display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+footer button{background:#fff;color:#08545a}
+#all{width:100%;min-height:120px;grid-column:auto}
+[hidden]{display:none!important}
+@media(max-width:640px){header{grid-template-columns:minmax(0,1fr)}header img{max-height:210px;order:-1}article{grid-template-columns:28px 48px minmax(0,1fr)}article>.mark{grid-column:3;justify-self:start}textarea{grid-column:1/-1}.fa{font-size:23px}}
+</style></head><body>
+<header><div><h1>Does this Persian sound right?</h1>
+<p>These COUNT lines are from a small game for learning spoken Tehrani Persian, set in Isfahan. No fluent speaker has checked them yet, so please be picky.</p>
+<p>Play a line, press "Mark" if something is wrong or unnatural, then copy your notes and paste them as a reply. Even one line helps.</p>
+<p>The voices are computer-made, and an AI wrote the poem and some other lines.</p></div>
+<img src="hero.jpg" alt="The game's version of Naqsh-e Jahan Square, with arcades, gardens and a traveller seen from behind"></header>
+<main><nav aria-label="Show"><button id="f-all" aria-pressed="true">All lines</button><button id="f-new" aria-pressed="false">AI-written lines</button><button id="f-mine" aria-pressed="false">My marks</button></nav>
+<div id="list"></div></main>
+<footer><span id="sum" aria-live="polite">No lines marked yet</span><button id="copy">Copy my notes</button><textarea id="all" readonly hidden aria-label="Your notes, to copy by hand"></textarea></footer>
+<script>{
+const SOUNDS=/*SOUNDS*/{};const G=/*DATA*/[];
+const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+let notes={},show='all';
+try{notes=JSON.parse(localStorage.getItem('line-notes')||'{}')}catch{}
+const rows=G.flatMap(g=>g.rows),audio=new Audio();
+const keep=()=>{try{localStorage.setItem('line-notes',JSON.stringify(notes))}catch{}window.claude?.hot?.snapshot(()=>({notes,show}));count()};
+const count=()=>{const n=Object.keys(notes).length;$('sum').textContent=n?n+(n==1?' line marked':' lines marked'):'No lines marked yet'};
+const draw=()=>{
+ $('list').innerHTML=G.map(g=>{const r=g.rows.filter(r=>show=='all'||(show=='new'?r.new:notes[r.fa]!=null));
+  return r.length?`<h2>${E(g.title)}</h2>`+r.map(r=>`<article data-n="${r.n}"><b>${r.n}</b>${r.clip?`<button class="play" aria-label="Play line ${r.n}"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M4 2l12 7-12 7z" fill="currentColor"/></svg></button>`:'<i></i>'}<div class="t"><p class="fa" lang="fa">${E(r.fa)}</p><p>${E(r.tr)}</p><p>${r.who?E(r.who)+': ':''}${E(r.en)}</p>${r.formal?`<small>Formal: <bdi lang="fa">${E(r.formal)}</bdi></small>`:''}${r.new?' <span>AI-written</span>':''}</div><button class="mark" aria-pressed="${notes[r.fa]!=null}">Mark</button>${notes[r.fa]!=null?`<textarea id="n${r.n}" aria-label="What is wrong with line ${r.n}?" placeholder="What is wrong, and what would you say?">${E(notes[r.fa])}</textarea>`:''}</article>`).join(''):''}).join('')||'<p>Nothing here yet. Press "Mark" beside a line that sounds wrong.</p>';
+ for(const k of ['all','new','mine'])$('f-'+k).setAttribute('aria-pressed',show==k);count()};
+for(const k of ['all','new','mine'])$('f-'+k).onclick=()=>{show=k;draw()};
+$('list').onclick=e=>{const a=e.target.closest('article'),b=e.target.closest('button');if(!b)return;const r=rows[a.dataset.n-1];
+ if(b.className=='play'){audio.src=SOUNDS[r.clip];audio.play().catch(()=>{})}
+ else{if(notes[r.fa]!=null){if(!notes[r.fa]||b.dataset.sure){delete notes[r.fa]}else{b.dataset.sure=1;b.textContent='Delete note?';return}}else notes[r.fa]='';keep();draw();$('n'+r.n)?.focus()}};
+$('list').oninput=e=>{notes[rows[e.target.closest('article').dataset.n-1].fa]=e.target.value;keep()};
+$('copy').onclick=async()=>{const t=rows.filter(r=>notes[r.fa]!=null).map(r=>`#${r.n} ${r.fa}\n${notes[r.fa].trim()||'(sounds wrong)'}`).join('\n\n');
+ if(!t){$('sum').textContent='Mark a line first';return}
+ try{await navigator.clipboard.writeText(t);$('sum').textContent='Copied. Now paste it as a reply'}catch{$('all').hidden=false;$('all').value=t;$('all').select();$('sum').textContent='Select this text and copy it'}};
+const boot=d=>{if(d?.notes){notes=d.notes;show=d.show||'all'}draw()};
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot({});
+}</script></body></html>

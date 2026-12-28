@@ -1,0 +1,12 @@
+{
+ "_comment": "The music for each place. Put a recording in this folder and name it in 'file' (such as audio/music/night.ogg) to use it instead. An empty 'file' plays the old placeholder. Fill in who made it and under which licence.",
+ "tracks": [
+  {
+   "id": "concert",
+   "file": "audio/music/evening_in_the_courtyard.wav",
+   "title": "Evening in the courtyard",
+   "artist": "Original piece made in code for this game",
+   "licence": "Made for this game"
+  }
+ ]
+}

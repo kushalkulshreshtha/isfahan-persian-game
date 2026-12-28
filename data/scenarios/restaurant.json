@@ -1,0 +1,414 @@
+{
+ "id": "restaurant",
+ "title": "Lunch at Golestan",
+ "goal": "Order a meal, then ask for the bill",
+ "place": "restaurant",
+ "speakers": {
+  "waitress": "Waitress",
+  "player": "You"
+ },
+ "leave_at": [
+  -1.6,
+  0,
+  2.4
+ ],
+ "goals": [
+  {
+   "id": "menu",
+   "english": "Ask for a menu"
+  },
+  {
+   "id": "order",
+   "english": "Order a dish and a drink"
+  },
+  {
+   "id": "bill",
+   "english": "Ask for the bill"
+  },
+  {
+   "id": "pay",
+   "english": "Insist politely and pay"
+  }
+ ],
+ "lines": [
+  {
+   "id": "w1",
+   "speaker": "waitress",
+   "colloquial": "سلام، خوش اومدین! بفرمایین بشینین.",
+   "translit": "Salām, khosh umadin! Befarmāyin beshinin.",
+   "english": "Hello, welcome! Please sit.",
+   "formal": "سلام، خوش آمدید! بفرمایید بنشینید.",
+   "audio_id": "restaurant_w1",
+   "needs_review": true
+  },
+  {
+   "id": "p2",
+   "speaker": "player",
+   "colloquial": "مرسی. منو دارین؟",
+   "translit": "Mersi. Menu dārin?",
+   "english": "Thanks. Do you have a menu?",
+   "formal": "متشکرم. منو دارید؟",
+   "audio_id": "restaurant_p2",
+   "needs_review": true
+  },
+  {
+   "id": "p3",
+   "speaker": "player",
+   "colloquial": "چی پیشنهاد می‌کنین؟",
+   "translit": "Chi pishnahād mikonin?",
+   "english": "What do you recommend?",
+   "formal": "چه پیشنهاد می‌کنید؟",
+   "audio_id": "restaurant_p3",
+   "needs_review": true
+  },
+  {
+   "id": "w4",
+   "speaker": "waitress",
+   "colloquial": "کباب کوبیده‌مون خیلی خوبه.",
+   "translit": "Kabāb kubide-mun kheyli khube.",
+   "english": "Our kubideh kebab is really good.",
+   "formal": "کباب کوبیده‌ی ما خیلی خوب است.",
+   "audio_id": "restaurant_w4",
+   "needs_review": true
+  },
+  {
+   "id": "p5",
+   "speaker": "player",
+   "colloquial": "تنده؟",
+   "translit": "Tonde?",
+   "english": "Is it spicy?",
+   "formal": "آیا تند است؟",
+   "audio_id": "restaurant_p5",
+   "needs_review": true
+  },
+  {
+   "id": "w6",
+   "speaker": "waitress",
+   "colloquial": "نه، اصلاً تند نیست.",
+   "translit": "Na, aslan tond nist.",
+   "english": "No, not spicy at all.",
+   "formal": "نه، اصلاً تند نیست.",
+   "audio_id": "restaurant_w6",
+   "needs_review": true
+  },
+  {
+   "id": "p7",
+   "speaker": "player",
+   "colloquial": "باشه، یه کوبیده با یه دوغ لطفاً.",
+   "translit": "Bāshe, ye kubide bā ye dugh lotfan.",
+   "english": "OK, one kubideh and a doogh, please.",
+   "formal": "باشد، یک کوبیده با یک دوغ لطفاً.",
+   "audio_id": "restaurant_p7",
+   "needs_review": true,
+   "pattern": {
+    "colloquial": "باشه، یه {dish} با یه {drink} لطفاً.",
+    "formal": "باشد، یک {dish} با یک {drink} لطفاً.",
+    "translit": "Bāshe, ye {dish} bā ye {drink} lotfan.",
+    "english": "OK, one {dish} and a {drink}, please."
+   }
+  },
+  {
+   "id": "w8",
+   "speaker": "waitress",
+   "colloquial": "چشم.",
+   "translit": "Chashm.",
+   "english": "Right away.",
+   "formal": "چشم.",
+   "audio_id": "restaurant_w8",
+   "needs_review": true
+  },
+  {
+   "id": "p9",
+   "speaker": "player",
+   "colloquial": "ببخشید، صورت‌حساب لطفاً.",
+   "translit": "Bebakhshid, surat-hesāb lotfan.",
+   "english": "Excuse me, the bill please.",
+   "formal": "ببخشید، صورت‌حساب لطفاً.",
+   "audio_id": "restaurant_p9",
+   "needs_review": true
+  },
+  {
+   "id": "w10",
+   "speaker": "waitress",
+   "colloquial": "قابل نداره.",
+   "translit": "Ghābel nadāre.",
+   "english": "It's nothing (taarof).",
+   "formal": "قابل ندارد.",
+   "audio_id": "restaurant_w10",
+   "needs_review": true
+  },
+  {
+   "id": "p11",
+   "speaker": "player",
+   "colloquial": "خواهش می‌کنم، چقدر می‌شه؟",
+   "translit": "Khāhesh mikonam, cheghadr mishe?",
+   "english": "Please, how much is it?",
+   "formal": "خواهش می‌کنم، چقدر می‌شود؟",
+   "audio_id": "restaurant_p11",
+   "needs_review": true
+  }
+ ],
+ "menu": [
+  {
+   "id": "chelo_kabab",
+   "kind": "dish",
+   "persian": "چلوکباب",
+   "translit": "Chelo kabāb",
+   "english": "Rice with kebab",
+   "price": "restaurant_chelo_kabab",
+   "prop": "kebab_plate",
+   "audio_id": "menu_chelo_kabab",
+   "needs_review": true
+  },
+  {
+   "id": "kubide",
+   "kind": "dish",
+   "persian": "کباب کوبیده",
+   "translit": "Kabāb kubide",
+   "english": "Minced-meat kebab",
+   "price": "restaurant_kubide",
+   "prop": "kebab_plate",
+   "audio_id": "menu_kubide",
+   "needs_review": true,
+   "order": {
+    "persian": "کوبیده",
+    "translit": "kubide",
+    "english": "kubideh"
+   }
+  },
+  {
+   "id": "juje",
+   "kind": "dish",
+   "persian": "جوجه کباب",
+   "translit": "Juje kabāb",
+   "english": "Chicken kebab",
+   "price": "restaurant_juje",
+   "prop": "kebab_plate",
+   "audio_id": "menu_juje",
+   "needs_review": true
+  },
+  {
+   "id": "ghorme",
+   "kind": "dish",
+   "persian": "قورمه سبزی",
+   "translit": "Ghorme sabzi",
+   "english": "Herb stew",
+   "price": "restaurant_ghorme",
+   "prop": "stew_bowl",
+   "audio_id": "menu_ghorme",
+   "needs_review": true
+  },
+  {
+   "id": "dugh",
+   "kind": "drink",
+   "persian": "دوغ",
+   "translit": "Dugh",
+   "english": "Yogurt drink",
+   "price": "restaurant_dugh",
+   "prop": "drink_jug",
+   "audio_id": "menu_dugh",
+   "needs_review": true
+  },
+  {
+   "id": "chay",
+   "kind": "drink",
+   "persian": "چای",
+   "translit": "Chāy",
+   "english": "Tea",
+   "price": "restaurant_chay",
+   "prop": "tea_tray",
+   "audio_id": "menu_chay",
+   "needs_review": true
+  }
+ ],
+ "first": "greet",
+ "steps": {
+  "greet": {
+   "kind": "say",
+   "line": "w1",
+   "next": "ask_menu"
+  },
+  "ask_menu": {
+   "kind": "choose",
+   "right": [
+    {
+     "line": "p2",
+     "next": "sit",
+     "goal": "menu"
+    }
+   ],
+   "avoid": [
+    "p3",
+    "p7"
+   ]
+  },
+  "sit": {
+   "kind": "stage",
+   "player": {
+    "position": [
+     -3.6,
+     0,
+     2.45
+    ],
+    "yaw": 0,
+    "move": "sit"
+   },
+   "npc": {
+    "position": [
+     -2.55,
+     0,
+     1.75
+    ],
+    "yaw": 124,
+    "move": "give"
+   },
+   "camera": {
+    "position": [
+     -5.1,
+     1.7,
+     0.35
+    ],
+    "look_at": [
+     -3.0,
+     1.0,
+     2.1
+    ]
+   },
+   "next": "read_menu"
+  },
+  "read_menu": {
+   "kind": "menu",
+   "next": "decide"
+  },
+  "decide": {
+   "kind": "choose",
+   "right": [
+    {
+     "line": "p3",
+     "next": "recommend"
+    },
+    {
+     "line": "p7",
+     "next": "order"
+    }
+   ],
+   "avoid": [
+    "p2",
+    "p5"
+   ]
+  },
+  "recommend": {
+   "kind": "say",
+   "line": "w4",
+   "next": "spicy"
+  },
+  "spicy": {
+   "kind": "choose",
+   "right": [
+    {
+     "line": "p5",
+     "next": "not_spicy"
+    },
+    {
+     "line": "p7",
+     "next": "order"
+    }
+   ],
+   "avoid": [
+    "p2",
+    "p3"
+   ]
+  },
+  "not_spicy": {
+   "kind": "say",
+   "line": "w6",
+   "next": "order"
+  },
+  "order": {
+   "kind": "order",
+   "line": "p7",
+   "goal": "order",
+   "next": "chashm",
+   "pick": [
+    "dish",
+    "drink"
+   ],
+   "title": "talk.pick"
+  },
+  "chashm": {
+   "kind": "say",
+   "line": "w8",
+   "next": "serve"
+  },
+  "serve": {
+   "kind": "stage",
+   "serve_at": [
+    -3.6,
+    0.766,
+    1.95
+   ],
+   "npc": {
+    "position": [
+     -2.55,
+     0,
+     1.75
+    ],
+    "yaw": 124,
+    "move": "give"
+   },
+   "caption": "A little later, your food arrives.",
+   "next": "ask_bill"
+  },
+  "ask_bill": {
+   "kind": "choose",
+   "right": [
+    {
+     "line": "p9",
+     "next": "taarof",
+     "goal": "bill"
+    }
+   ],
+   "avoid": [
+    "p11"
+   ]
+  },
+  "taarof": {
+   "kind": "say",
+   "line": "w10",
+   "next": "taarof_note"
+  },
+  "taarof_note": {
+   "kind": "note",
+   "text": "Taarof: Iranians often politely refuse payment or say 'it's nothing'. This is courtesy, not a real offer. Insist politely and pay.",
+   "next": "insist"
+  },
+  "insist": {
+   "kind": "choose",
+   "right": [
+    {
+     "line": "p11",
+     "next": "price"
+    }
+   ],
+   "avoid": [
+    "p9"
+   ]
+  },
+  "price": {
+   "kind": "price",
+   "next": "pay"
+  },
+  "pay": {
+   "kind": "pay",
+   "goal": "pay",
+   "next": "end"
+  },
+  "end": {
+   "kind": "end"
+  }
+ },
+ "icon": "tea",
+ "voices": {
+  "waitress": "woman"
+ }
+}
